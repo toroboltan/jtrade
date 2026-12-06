@@ -225,6 +225,28 @@ def _signal_card(p: Proposal, equity: float, layout_id: str | None,
       </article>"""
 
 
+def _swing_cell(swing: dict | None) -> str:
+    """EMA5/15 crossover badge — informational only, mirrors the MA Road Map
+    convention (display-only, never feeds Stage/Signal or order proposals)."""
+    swing = swing or {}
+    regime = swing.get("regime")
+    if regime is None:
+        return '<td class="c-swing">—</td>'
+    sig = swing.get("signal")
+    if sig == "Buy":
+        return '<td class="c-swing"><span class="pill pill--buy">▲ Buy</span></td>'
+    if sig == "Sell":
+        return '<td class="c-swing"><span class="pill pill--sell">▼ Sell</span></td>'
+    bullish = regime == "bullish"
+    arrow = "▲" if bullish else "▼"
+    cls = "up" if bullish else "down"
+    rel = "above" if bullish else "below"
+    bars_since = swing.get("bars_since")
+    since = "" if bars_since is None else f", crossed {bars_since} session{'s' if bars_since != 1 else ''} ago"
+    title = html.escape(f"EMA5 {rel} EMA15 (swing {regime}){since}")
+    return f'<td class="c-swing"><span class="swing-arrow {cls}" title="{title}">{arrow}</span></td>'
+
+
 def _row(r: ScreenRow, layout_id: str | None, names: dict[str, str] | None = None) -> str:
     monitor = not r.tradable
     cls = []
@@ -261,6 +283,7 @@ def _row(r: ScreenRow, layout_id: str | None, names: dict[str, str] | None = Non
     tkr = html.escape(r.ticker)
     tkr_link = _tkr_html(r.ticker, layout_id, name=(names or {}).get(r.ticker.upper()))
     chg_val = "" if r.change_pct is None else f"{r.change_pct:.8f}"
+    swing_cell = _swing_cell(r.swing)
     ma_cells = "".join(
         f'<td class="num mono{_ma_class(r.ma_diffs.get(key))}">{_fmt_change(r.ma_diffs.get(key))}</td>'
         for key, *_rest in MA_ROADMAP
@@ -272,7 +295,7 @@ def _row(r: ScreenRow, layout_id: str | None, names: dict[str, str] | None = Non
         f'<td class="num mono">{price}</td>'
         f'<td class="num mono{chg_cls}">{change}</td>'
         f'<td class="c-stage">{stage_cell}</td>'
-        f'<td class="c-sig">{sig}</td>{ma_cells}</tr>'
+        f'<td class="c-sig">{sig}</td>{swing_cell}{ma_cells}</tr>'
     )
 
 
@@ -296,7 +319,7 @@ def _panel(name: str, rows: list[ScreenRow], layout_id: str | None,
         </div>
         <div class="tablewrap">
           <table>
-            <thead><tr><th>Ticker</th><th class="num">Price</th><th class="num sortable" data-sort="chg">Chg</th><th>Stage</th><th>Signal</th>{_MA_TH}</tr></thead>
+            <thead><tr><th>Ticker</th><th class="num">Price</th><th class="num sortable" data-sort="chg">Chg</th><th>Stage</th><th>Signal</th><th title="5/15-day EMA crossover — informational, not an order signal">Swing</th>{_MA_TH}</tr></thead>
             <tbody>
 {body}
             </tbody>
@@ -696,6 +719,9 @@ tbody tr:hover{background:var(--panel-2)}
 .c-tkr .tkrname{font-family:var(--font-mono); font-weight:600}
 td.num{font-size:.82rem}
 td.up{color:var(--up)} td.down{color:var(--down)}
+.swing-arrow{font-size:.9rem; cursor:default}
+.swing-arrow.up{color:var(--up); opacity:.75}
+.swing-arrow.down{color:var(--down); opacity:.75}
 .stage{display:inline-flex; align-items:center; gap:.4rem; font-size:.8rem; color:var(--text)}
 .stage--na{color:var(--faint)}
 .stage.s1{color:var(--s1)} .stage.s2{color:var(--s2)} .stage.s3{color:var(--s3)} .stage.s4{color:var(--s4)}
