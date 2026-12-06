@@ -5,6 +5,7 @@
     jtrade scan [--offline]           # screen universe -> report + pending_orders.yaml
     jtrade review [--list|--approve ID|--reject ID]
     jtrade execute [--live]           # transmit approved orders (DRY_RUN unless --live)
+    jtrade refresh-names [--force]    # (re)fetch ticker -> full name mapping (yfinance)
 """
 
 from __future__ import annotations
@@ -13,7 +14,7 @@ import argparse
 import json
 import sys
 
-from . import core
+from . import core, ticker_names
 from .config import load_settings
 
 FRONT_END = "cli"
@@ -65,6 +66,13 @@ def cmd_execute(args) -> int:
     return 0
 
 
+def cmd_refresh_names(args) -> int:
+    settings = load_settings()
+    res = ticker_names.refresh_names(settings, force=args.force)
+    _print(res)
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="jtrade", description=__doc__,
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -88,6 +96,10 @@ def build_parser() -> argparse.ArgumentParser:
     ex = sub.add_parser("execute", help="transmit approved orders (guarded)")
     ex.add_argument("--live", action="store_true", help="actually transmit (DRY_RUN off)")
     ex.set_defaults(func=cmd_execute)
+
+    rn = sub.add_parser("refresh-names", help="(re)fetch ticker -> full name mapping via yfinance")
+    rn.add_argument("--force", action="store_true", help="refetch every ticker, not just missing ones")
+    rn.set_defaults(func=cmd_refresh_names)
     return p
 
 

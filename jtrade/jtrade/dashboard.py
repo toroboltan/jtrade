@@ -66,18 +66,22 @@ def _tv_url(ticker: str, layout_id: str) -> str:
     return f"https://www.tradingview.com/chart/{layout_id}/?symbol={sym}"
 
 
-def _tkr_html(ticker: str, layout_id: str | None, css_class: str = "tkrname") -> str:
+def _tkr_html(ticker: str, layout_id: str | None, css_class: str = "tkrname",
+              name: str | None = None) -> str:
     esc = html.escape(ticker)
+    title_attr = f' title="{html.escape(name)}"' if name else ""
     if not layout_id:
-        return f'<span class="{css_class}">{esc}</span>'
+        return f'<span class="{css_class}"{title_attr}>{esc}</span>'
     url = html.escape(_tv_url(ticker, layout_id))
-    return f'<a class="{css_class}" href="{url}" target="_blank" rel="noopener">{esc}</a>'
+    return f'<a class="{css_class}" href="{url}"{title_attr} target="_blank" rel="noopener">{esc}</a>'
 
 
-def _tkr_cell(tickers: str, layout_id: str | None, css_class: str = "tkrname") -> str:
+def _tkr_cell(tickers: str, layout_id: str | None, names: dict[str, str] | None = None,
+              css_class: str = "tkrname") -> str:
     """Render a (possibly comma-separated) ticker field as one link per symbol."""
+    names = names or {}
     parts = [t.strip() for t in tickers.split(",") if t.strip()]
-    return ", ".join(_tkr_html(t, layout_id, css_class) for t in parts)
+    return ", ".join(_tkr_html(t, layout_id, css_class, names.get(t.upper())) for t in parts)
 
 
 def _load_compass(settings: Settings) -> dict | None:
@@ -88,11 +92,16 @@ def _load_compass(settings: Settings) -> dict | None:
         return yaml.safe_load(fh) or None
 
 
+def _load_ticker_names(settings: Settings) -> dict[str, str]:
+    from .ticker_names import load_names
+    return load_names(settings)
+
+
 _LEAN_ICON = {"bullish": "▲", "bearish": "▼", "neutral": "●"}
 _SCENARIO_STAGE = {"Bull": "s2", "Base": "s3", "Bear": "s4"}
 
 
-def _compass(data: dict, layout_id: str | None) -> str:
+def _compass(data: dict, layout_id: str | None, names: dict[str, str] | None = None) -> str:
     src = data.get("source", {})
     m = data.get("map", {})
     val = data.get("validation", {})
@@ -123,7 +132,7 @@ def _compass(data: dict, layout_id: str | None) -> str:
     )
 
     watch_rows = "".join(
-        f"""<tr><td class="c-tkr">{_tkr_cell(w.get('ticker', ''), layout_id)}</td>
+        f"""<tr><td class="c-tkr">{_tkr_cell(w.get('ticker', ''), layout_id, names)}</td>
             <td>{html.escape(w.get('thesis', ''))}</td>
             <td><span class="pill pill--watch">{html.escape(w.get('status', ''))}</span></td></tr>"""
         for w in data.get("watchlist", [])
@@ -181,17 +190,19 @@ def _roadmap_legend() -> str:
 # --------------------------------------------------------------------------- #
 # fragments
 # --------------------------------------------------------------------------- #
-def _signal_card(p: Proposal, equity: float, layout_id: str | None) -> str:
+def _signal_card(p: Proposal, equity: float, layout_id: str | None,
+                  names: dict[str, str] | None = None) -> str:
     entry, stop, limit = p.entry, p.stop_price or 0.0, p.limit_price
     stop_dist = (entry - stop) / entry * 100 if entry and stop else 0.0
     risk_pct = p.risk_amount / equity * 100 if equity else 0.0
     cost_pct = p.est_cost / equity * 100 if equity else 0.0
     limit_str = f"{limit:,.4f}" if limit is not None else "MKT"
+    names = names or {}
     return f"""
       <article class="signal">
         <header class="signal__head">
           <div class="signal__id">
-            {_tkr_html(p.ticker, layout_id, css_class="tkr")}
+            {_tkr_html(p.ticker, layout_id, css_class="tkr", name=names.get(p.ticker.upper()))}
             <span class="signal__sheet">{html.escape(p.sheet)}</span>
           </div>
           <span class="pill pill--buy">BUY</span>
@@ -214,7 +225,7 @@ def _signal_card(p: Proposal, equity: float, layout_id: str | None) -> str:
       </article>"""
 
 
-def _row(r: ScreenRow, layout_id: str | None) -> str:
+def _row(r: ScreenRow, layout_id: str | None, names: dict[str, str] | None = None) -> str:
     monitor = not r.tradable
     cls = []
     if r.signal == "Buy":
@@ -248,14 +259,15 @@ def _row(r: ScreenRow, layout_id: str | None) -> str:
     mon = ('<span class="montag" title="monitor-only — no order proposals">M</span>'
            if monitor else "")
     tkr = html.escape(r.ticker)
-    tkr_link = _tkr_html(r.ticker, layout_id)
+    tkr_link = _tkr_html(r.ticker, layout_id, name=(names or {}).get(r.ticker.upper()))
+    chg_val = "" if r.change_pct is None else f"{r.change_pct:.8f}"
     ma_cells = "".join(
         f'<td class="num mono{_ma_class(r.ma_diffs.get(key))}">{_fmt_change(r.ma_diffs.get(key))}</td>'
         for key, *_rest in MA_ROADMAP
     )
     return (
         f'<tr class="{" ".join(cls)}" data-signal="{r.signal}" '
-        f'data-stage="{r.stage or 0}" data-mon="{int(monitor)}" data-tkr="{tkr}">'
+        f'data-stage="{r.stage or 0}" data-mon="{int(monitor)}" data-tkr="{tkr}" data-chg="{chg_val}">'
         f'<td class="c-tkr">{tkr_link}{mon}</td>'
         f'<td class="num mono">{price}</td>'
         f'<td class="num mono{chg_cls}">{change}</td>'
@@ -264,12 +276,13 @@ def _row(r: ScreenRow, layout_id: str | None) -> str:
     )
 
 
-def _panel(name: str, rows: list[ScreenRow], layout_id: str | None) -> str:
+def _panel(name: str, rows: list[ScreenRow], layout_id: str | None,
+           names: dict[str, str] | None = None) -> str:
     counts = _stage_counts(rows)
     nsig = sum(1 for r in rows if r.signal in ("Buy", "Sell"))
     sig_badge = (f'<span class="panel__sig">{nsig} signal{"s" if nsig != 1 else ""}</span>'
                  if nsig else "")
-    body = "\n".join(_row(r, layout_id) for r in rows)
+    body = "\n".join(_row(r, layout_id, names) for r in rows)
     esc = html.escape(name)
     return f"""
       <section class="panel" data-sheet="{esc}">
@@ -283,7 +296,7 @@ def _panel(name: str, rows: list[ScreenRow], layout_id: str | None) -> str:
         </div>
         <div class="tablewrap">
           <table>
-            <thead><tr><th>Ticker</th><th class="num">Price</th><th class="num">Chg</th><th>Stage</th><th>Signal</th>{_MA_TH}</tr></thead>
+            <thead><tr><th>Ticker</th><th class="num">Price</th><th class="num sortable" data-sort="chg">Chg</th><th>Stage</th><th>Signal</th>{_MA_TH}</tr></thead>
             <tbody>
 {body}
             </tbody>
@@ -298,6 +311,7 @@ def _panel(name: str, rows: list[ScreenRow], layout_id: str | None) -> str:
 def render(result: ScreenResult, proposals: list[Proposal], equity: float,
            cash: float, settings: Settings) -> dict[str, Path]:
     layout_id = settings.tradingview_layout_id
+    names = _load_ticker_names(settings)
     all_rows = result.rows
     gcounts = _stage_counts(all_rows)
     gtotal = sum(gcounts.values())
@@ -310,16 +324,16 @@ def render(result: ScreenResult, proposals: list[Proposal], equity: float,
     buys = [p for p in proposals
             if p.action == "BUY" and not p.dropped and not p.reference_only and p.quantity > 0]
     if buys:
-        cards = "".join(_signal_card(p, equity, layout_id) for p in buys)
+        cards = "".join(_signal_card(p, equity, layout_id, names) for p in buys)
     else:
         cards = ('<article class="signal signal--empty"><p>No actionable '
                  'Stage&nbsp;1&nbsp;→&nbsp;2 signals in this scan. The universe is '
                  'screened and reported below.</p></article>')
 
-    panels = "".join(_panel(name, rows, layout_id) for name, rows in result.by_sheet.items())
+    panels = "".join(_panel(name, rows, layout_id, names) for name, rows in result.by_sheet.items())
 
     compass_data = _load_compass(settings)
-    compass_html = _compass(compass_data, layout_id) if compass_data else ""
+    compass_html = _compass(compass_data, layout_id, names) if compass_data else ""
 
     date_part = result.generated_at.strftime("%Y-%m-%d")
     time_part = result.generated_at.strftime("%H:%M:%S")
@@ -670,6 +684,12 @@ a.tkr:hover, a.tkrname:hover{color:var(--accent-ink); text-decoration:underline}
 table{width:100%; border-collapse:collapse; font-size:.85rem}
 thead th{position:sticky; top:0; text-align:left; font-size:.62rem; text-transform:uppercase; letter-spacing:.1em; color:var(--faint); font-weight:600; padding:.5rem 1rem; background:var(--panel); border-bottom:1px solid var(--border)}
 th.num, td.num{text-align:right}
+th.sortable{cursor:pointer; user-select:none}
+th.sortable:hover{color:var(--accent-ink)}
+th.sortable[data-dir]{color:var(--accent-ink)}
+th.sortable::after{content:""; display:inline-block; width:.6em; margin-left:.2em}
+th.sortable[data-dir="desc"]::after{content:"▼"}
+th.sortable[data-dir="asc"]::after{content:"▲"}
 tbody td{padding:.44rem 1rem; border-bottom:1px solid var(--border)}
 tbody tr:last-child td{border-bottom:0}
 tbody tr:hover{background:var(--panel-2)}
@@ -753,5 +773,27 @@ _JS = r"""
     });
   });
   document.getElementById('q').addEventListener('input',function(e){q=e.target.value.trim().toLowerCase(); apply();});
+
+  function sortPanelByChg(panel, dir){
+    var tbody=panel.querySelector('tbody');
+    var rows=[].slice.call(tbody.querySelectorAll('tr'));
+    rows.sort(function(a,b){
+      var av=parseFloat(a.getAttribute('data-chg'));
+      var bv=parseFloat(b.getAttribute('data-chg'));
+      if(isNaN(av)) av = dir==='asc' ? Infinity : -Infinity;
+      if(isNaN(bv)) bv = dir==='asc' ? Infinity : -Infinity;
+      return dir==='asc' ? av-bv : bv-av;
+    });
+    rows.forEach(function(tr){ tbody.appendChild(tr); });
+  }
+  panels.forEach(function(p){
+    var th=p.querySelector('th.sortable');
+    if(!th) return;
+    th.addEventListener('click',function(){
+      var dir = th.getAttribute('data-dir')==='desc' ? 'asc' : 'desc';
+      th.setAttribute('data-dir', dir);
+      sortPanelByChg(p, dir);
+    });
+  });
 })();
 """

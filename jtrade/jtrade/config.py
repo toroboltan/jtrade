@@ -83,6 +83,14 @@ class Settings:
         return _resolve(override) if override else self.project_root / "market-compass" / "current.yaml"
 
     @property
+    def ticker_names_file(self) -> Path:
+        """Static ticker -> full company/fund name mapping for dashboard tooltips.
+        Overridable via report.ticker_names_file; missing file is fine — ticker
+        tooltips just don't render. Populated/refreshed via `jtrade refresh-names`."""
+        override = self.report.get("ticker_names_file")
+        return _resolve(override) if override else self.project_root / "ticker-names" / "ticker_names.json"
+
+    @property
     def tradingview_layout_id(self) -> str | None:
         """Saved TradingView chart layout id for per-ticker chart links (tradingview.layout_id).
         Missing/unset is fine — ticker links just don't render."""
