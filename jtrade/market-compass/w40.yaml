@@ -91,61 +91,59 @@ watchlist:
     status: "WATCH — repair basket"
 
 validation:
-  as_of: "2026-09-28"
-  concluded_scenario: "Base (Yellow Light) — the week opened with the exact stress test the newsletter flagged (Strait of Hormuz risk reigniting, yields pushing to fresh multi-year highs) already showing up; the S&P held inside the 7609-7800 range but slid toward its lower half rather than testing the 7800 breakout."
+  as_of: "2026-10-05"
+  concluded_scenario: "Base (Yellow Light), leaning Bull. The S&P rose +0.66% to 7,773.95, its highest close of the w40 cycle and only ~26 points (0.3%) below the 7800 breakout/reversal level. The Nasdaq (27,477.31, +1.05%) and NVDA closed at record highs. Equal-weight (RSP +0.66%) and small caps (IWM +0.66%) kept pace with SPY. The holdout is rates: the 10-year rose another 3bp to 5.31%, still near its highest level since 2002. Base remains the official read until a sustained close above 7800."
   concluded_note: >-
-    IB Gateway was unreachable today — both check_connection and
-    check_subscriptions returned a TimeoutError against 127.0.0.1:4001 — so this
-    validation pass relies on external reporting rather than our own account/
-    scan data; no run_scan or dashboard republish has been done yet for w40, and
-    account/positions could not be confirmed. Real market data: the S&P 500 fell
-    0.77% to close at 7,683.69, comfortably inside the newsletter's 7609-7800
-    base-case range but a rough start to the week rather than a push toward the
-    7800 breakout area. The 10-year Treasury yield climbed to roughly 5.21-5.25%,
-    the highest level since 2007, as traders refocused on hawkish Fed commentary
-    plus a lack of progress in US-Iran talks. Oil was the day's dominant story:
-    WTI spiked as high as ~$96.54 intraday before settling near $92.60 (+0.2%),
-    after President Trump said Saturday he rejected Iran's latest proposal to
-    reopen the Strait of Hormuz — though Saudi Arabia reportedly restored ~3.5
-    million barrels/day via an alternate pipeline, which likely capped the
-    spike. VIX stayed low at 14.87, still no confirmation of a broad risk-off
-    move despite the equity/bond/oil volatility. SMH pulled back to ~$594.80
-    (-1.9% from Friday's $606.56 close) but remains well clear of the 573 level
-    that mattered in prior weeks. HYG closed at $77.54, essentially flat-to-
-    slightly-softer versus Friday, with high-yield spreads still contained
-    (~2.80% OAS as of the most recent read) — no sign yet of the credit crack
-    that would turn this more serious. Net: today looks like the newsletter's
-    own flagged risk (rates + Hormuz) showing up on schedule, but contained
-    within the stated Base-case range rather than breaking it — Base stays the
-    most probable scenario, with the Bear case's 7609 level now somewhat closer
-    than it was Friday.
+    IB Gateway connected (account U1169748, net liq $6,613.21, cash
+    $6,073.46, live market data confirmed). Position review: the same 9
+    positions as on 10/2 (FNGS, GGME, AMD, DRAM, IHAK, FDN, SOXX, IBIT,
+    IBB), with unchanged quantities and average costs, so nothing was closed
+    or added since Friday. Versus the last persisted snapshot (9/19), SCHD,
+    XLE and XSW have been closed, AMD and SOXX were opened, and FNGS, GGME
+    and DRAM were added to. 8 of 9 are now in the money: IBIT $48.56 vs
+    $45.147 (+7.56%), FDN $293.83 vs $284.82 (+3.16%), IHAK $69.64 vs
+    $67.690 (+2.88%), SOXX $589.51 vs $577.215 (+2.13%), GGME $66.54 vs
+    $65.648 (+1.36%), DRAM $61.67 vs $61.10 (+0.93%), FNGS $83.50 vs
+    $82.940 (+0.68%, flipped to in the money today), AMD $631.75 vs
+    $629.947 (+0.29%). One is out of the money: IBB $207.96 vs $215.756
+    (-3.61%, improved from -4.85% on +1.30% today). The combined unrealized
+    gain is about +$7.25. All closes are IBKR daily bars dated 2026-10-05.
+    Market: the S&P 500 rose +0.66% to 7,773.95, the Dow +0.18% to
+    51,267.90 and the Nasdaq +1.05% to a record 27,477.31. NVDA closed at a
+    record $238.90 (+2.12%). ISM services was 54.9 for September, roughly
+    in line. The 10-year yield rose 3bp to 5.31% and stays near its highest
+    level since 2002, so stocks are again rising alongside higher yields
+    rather than because of lower ones. Oil eased: USO -2.29%, with WTI
+    around $89-90 and Brent near $102, a Brent-WTI spread above $11.
+    Iran's parliament speaker Ghalibaf reiterated that the Strait of
+    Hormuz stays closed until Washington meets Tehran's conditions, so the
+    supply risk has not gone away. VIX was 15.52 (+0.21), contained. HYG
+    was $76.98 (+0.09%), so credit is flat with no new stress.
   premises:
     - label: "S&P 500 vs key levels (7609 support / 7650 / 7700 / 7800 breakout-reversal area / 8003-8035 target zone)"
-      lean: neutral
-      detail: "SPX closed 7,683.69 (-0.77%), comfortably inside the 7609-7800 base-case range and well clear of the 7609 critical support, but sliding toward the lower half of the range rather than pressing the 7800 breakout/reversal test."
+      lean: bullish
+      detail: "Cash S&P +0.66% to 7,773.95 (SPY $774.83). This is the highest close of the w40 cycle and about 0.3% below 7800, and it is 165 points above the 7609 Bear trigger. The inverse head-and-shoulders setup completes only with a sustained close above 7800, which hasn't happened yet."
     - label: "Breadth beneath the index (% above MAs, % of stocks >20% off highs)"
-      lean: neutral
-      detail: "No independent same-day recompute of the newsletter's own stats (32.8%/28.2%/34.8%/41.2% above 10-/50-/100-/200-day MAs, ~40% of stocks >20% off highs) — these remain sourced, Friday-dated facts pending this week's own confirmation."
+      lean: bullish
+      detail: "The newsletter's own breadth stats were not recomputed. RSP $211.12 (+0.66%) and IWM $283.38 (+0.66%) exactly matched SPY (+0.67%), the second straight session in which equal-weight and small caps kept pace. That is participation, not just mega-cap strength."
     - label: "Repair vs. rollover in previously-damaged areas (biotech/airlines/homebuilders, MCD/TXN/CRDO/ALAB/AMGN/MRNA/COST/DAL)"
       lean: neutral
-      detail: "Too early in the week for a same-day read; no IBKR data available today (Gateway down) to check these names individually. First real test arrives as the week progresses."
+      detail: "Still mixed, but biotech improved: MRNA +6.95%, ALAB +3.43%, IBB +1.30%, MCD +0.50%, TXN +0.37%, COST +0.31%, AMGN flat (-0.01%, its slide paused). Laggards were CRDO -2.82% (giving back Friday's +4%) and DAL -1.20% ahead of its earnings this week. 6 of 8 names were up or flat, but the basket has not resolved."
     - label: "Leadership concentration (large-cap growth, Magnificent 7 rotation, semiconductor/memory strength)"
-      lean: bearish
-      detail: "SMH itself pulled back ~1.9% today alongside the broader market sell-off — a reminder that even current leaders aren't immune to a rates/oil-driven risk-off day, though the pullback stays well above the 573 level that mattered in prior weeks."
+      lean: bullish
+      detail: "Nasdaq and NVDA ($238.90, +2.12%) closed at records. MAGS $73.50 (+1.25%): TSLA +2.20%, META +1.90%, MSFT +1.48% and GOOGL +0.86% were up, while AAPL (-0.24%) and AMZN (-0.05%) were flat. SMH $633.90 (+0.52%) is a new high for this cycle and well clear of 573. Memory paused: MU -1.02% to $1,063.96, AMD -0.34%."
     - label: "Rates vs. oil (10-year near/above 5%, Strait of Hormuz risk)"
       lean: bearish
-      detail: "10-year yield pushed to ~5.21-5.25%, the highest since 2007, while WTI spiked to ~$96.54 intraday (settling near $92.60) after Trump rejected Iran's Hormuz-reopening proposal Saturday — close to the newsletter's explicitly-flagged 'damaging combination' of yields rising while other pressures build, though Saudi Arabia's alternate-pipeline restoration likely capped the oil spike."
+      detail: "The 10-year rose 3bp to 5.31%, near its highest level since 2002 and still trending higher despite Friday's weak jobs report. Oil eased (USO -2.29%, WTI about $89-90), but Brent is near $102 with a Brent-WTI spread above $11. Ghalibaf repeated that Hormuz stays closed until US conditions are met. Equities are ignoring this for now, but it is the main open risk."
     - label: "Credit and cross-asset confirmation (HYG, VIX, hedges)"
       lean: neutral
-      detail: "HYG $77.54, essentially flat vs Friday's close, with spreads still contained (~2.80% OAS) — no widening yet. VIX stayed low at 14.87 despite the day's yield/oil volatility, still no broad risk-off confirmation."
+      detail: "HYG $76.98 (+0.09%), flat. VIX 15.52 (+0.21), still contained. Credit, volatility and hedges do not confirm stress."
     - label: "Flow/positioning backdrop and quarter-end (Sept 30) mechanics"
       lean: neutral
-      detail: "Unchanged from the newsletter's own framing — last week's $37.6B equity-fund inflow stayed concentrated in large-cap/tech while small-cap funds lost another $1.02B. Quarter-end (Wed Sept 30) and Micron's after-the-close earnings that day are still ahead, not yet live."
+      detail: "Quarter-end is past. ISM services was 54.9, roughly in line, and did not move markets. Q3 earnings season starts this week (DAL, PEP, STZ, LEVI), which is the next flow catalyst."
   next_catalysts:
-    - "Does WTI reverse further on renewed Hormuz risk, or stabilize near $92-93 after Saturday's Trump/Iran setback and Saudi Arabia's alternate-pipeline restoration"
-    - "Does the 10-year keep climbing past ~5.25% (fresh multi-year highs) or stabilize — the newsletter's 'damaging combination' is yields rising WHILE earnings, credit and leadership weaken together"
-    - "Micron (MU) reports after the close Wednesday Sept 30 — key test of memory/HBM demand and pricing, and whether strong results actually attract buyers"
-    - "Does biotech/airlines/homebuilders repair (and MCD/TXN/CRDO/ALAB/AMGN/MRNA/COST/DAL specifically) continue, or stall now that the week opened with a broad risk-off day"
-    - "Does SMH hold well clear of 573 even after today's pullback, or does semiconductor/mega-cap leadership start weakening alongside the broader market"
-    - "HYG and credit spreads — still contained (~2.80% OAS) but the level to watch for a real warning sign is material widening, not just a soft print"
-    - "IB Gateway was unreachable today (TimeoutError on check_connection/check_subscriptions) — reconnect, confirm account/positions, and run a full scan to fold our own data into this validation"
+    - "S&P 7800: a sustained close above it completes the inverse head-and-shoulders and moves the 8000-8035 zone toward the Bull case. A rejection from here would keep the range intact."
+    - "10-year at 5.31%: watch whether it takes out Friday's 5.344% intraday high. Stocks keep rising alongside higher yields, but that is the main tension in this market."
+    - "Hormuz: Iran says the strait stays closed until its conditions are met, and the Brent-WTI spread remains above $11."
+    - "Earnings season begins: DAL (repair-basket airline, -1.20% today), PEP, STZ and LEVI report this week."
+    - "IBB position (-3.61%) is the only holding out of the money. Biotech improved today (MRNA +6.95%, IBB +1.30%); watch whether that continues."

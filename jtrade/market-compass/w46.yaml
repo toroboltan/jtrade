@@ -1,0 +1,318 @@
+source:
+  title: "Was That the Shakeout, or Is There More to Come?"
+  author: "C.E. Kirk — Kirk's Opportunities"
+  published: "2026-11-08"
+  url: "https://kirksopportunities.com/p/was-that-the-shakeout-or-is-there"
+  week_label: "w46"
+  update:
+    title: "Getting Shaken Out Is Easy. Getting Back In Isn't."
+    author: "C.E. Kirk — Kirk's Opportunities"
+    published: "2026-11-09"
+    url: "https://kirksopportunities.com/p/getting-shaken-out-is-easy-getting"
+    note: >-
+      Same w46 week; a follow-on article reacting to Monday 11/9's rally,
+      sourced from "w46_marketCompass_update_1110.pdf". Not a new issue
+      number, so folded into this file rather than archived separately.
+  update2:
+    title: "A Down Day That Didn't Quite Kill The Bounce"
+    author: "C.E. Kirk — Kirk's Opportunities"
+    published: "2026-11-10"
+    url: "https://kirksopportunities.com/p/a-down-day-that-didnt-quite-kill"
+    note: >-
+      Third same-w46-week piece, sourced from
+      "w46_marketCompass_update_1110b.pdf" — reacts to Tuesday 11/10's
+      session (CPI-driven pullback). Folded in rather than archived
+      separately, same as the 11/9 update.
+
+# w46 is built from the Part-A newsletter (11/8) plus two same-week
+# follow-ups (11/9 "Getting Shaken Out...", 11/10 "A Down Day That Didn't
+# Quite Kill The Bounce"). Unlike the last several issues, none of the
+# three states a numeric Bull/Base/Bear split — Kirk frames qualitative
+# "ways this could play out" without weighting them. The probabilities
+# below remain Claude's own estimate, flagged as such.
+# The 11/10 piece reacts to Tuesday's CPI-driven pullback (SPX 7,520.93,
+# -0.38%, giving back only ~29 of Monday's 173-point rally — ~83% of the
+# gain held) and reads as more cautious than 11/9's broad-rally framing:
+# Kirk's own words are "we haven't seen the correction low yet," flags
+# "significant risk" if a renewed 200-day MA test fails, and calls QQQ
+# (still under its 200-day MA) "a dead man walking until proven
+# otherwise." He does note one incremental positive — SPX registered a
+# third consecutive higher daily low (7,470 Tuesday) and equal-weight RSP
+# held up well, close to a bullish cup/handle setup near last Thursday's
+# high. He replaces the 11/9 four-step tactical ladder with a tighter,
+# four-row conditional decision table keyed to specific levels (see
+# decision_map). Also: October CPI (headline +0.4%, core +0.3% for a 3rd
+# straight month) plus Gov. Waller's pre-release comment that core ~0.3%+
+# "would justify considering" a half-point December hike reads hawkish,
+# though Fed futures still price only a quarter-point hike as of 11/10 —
+# Friday's PPI is the next test. Kirk also references (skeptically,
+# satirically) a circulating NVDA/Jensen-Huang personal-scandal narrative
+# as likely social-media distraction rather than fact — he discloses he
+# personally holds NVDA-exposed names, same unverified-rumor status noted
+# in the watchlist below, now corroborated as "circulating" by a second
+# source (the newsletter itself) without confirming it's true.
+# Context: the week opened with Wednesday's post-election relief rally
+# (+1.6% to 7,688.62) proving a head fake, then Thursday's -4.36% reversal
+# (7,353.73, worst day since the April 2025 tariff crash, Nasdaq 100 -6.4%)
+# erased it, and Friday's early bounce faded to close +0.3% at 7,376.86 —
+# a fourth straight weekly loss (-2.7% on the week), ~6% below the Oct 6
+# record. Kirk's lead theory is forced/leveraged liquidation (hedge fund
+# gross leverage ~310%, a five-year high) rather than a fundamental shift.
+# The 11/9 follow-up reinforces that theory: Monday's rally was broad
+# (QQQ +3.6%, SPY +2.5%, IWM +3.2%, all 11 S&P sectors higher, 75% of
+# stocks advancing), not just the most-damaged names, and Kirk frames the
+# S&P's prior double-top bull-trap reversal (which had projected
+# 7,198-7,170) as itself now "trapped" by the reclaim above 7,507 — a
+# bull-trap-becomes-bear-trap read. He also drops a new tactical 4-step
+# decision map (test the waters -> add on successful retests -> press the
+# advantage -> respect failed setups) for selectively rebuilding positions
+# rather than a static scenario split. He still flags the bearish 1978
+# correlation scenario as a reason for caution, not his primary case.
+
+map:
+  range_low: "7,470 (Tuesday 11/10's intraday low, held and became a 3rd-consecutive higher daily low per the 11/10 update) is the new nearest test. Behind it: 7,330 (S&P 200-day MA, refined from last week's ~7,325 estimate) — per the 11/10 decision table, a sustained failure of 7,330 would mean 'the problem is larger than an ordinary pullback.' 7,507 (11/9's warning line) sits between the two and was tested but not breached on 11/10 (SPX cash ~7,521)."
+  breakdown_target: "7,198–7,170 (bull-trap reversal targets if 7,330/the 200-day MA are decisively broken and fail to recover) — 'or lower' per the letter. Kirk's 11/9 update frames this projection as itself now a trapped bear-trap setup following the reclaim above 7,507; the 11/10 update doesn't restate this number but its 'selling extends toward 7,330 and fails' row implies the same downside path."
+  range_high: "7,550 (reclaim of Monday 11/9's closing area, per the 11/10 decision table's first row) -> 7,620–7,697 resistance (also cited as 7,620–7,680 elsewhere), near the 50-day MA — Kirk's bar for 'genuine repair'/'sustainable recovery,' now paired explicitly with the Nasdaq-100 index regaining its 200-day average near 28,000."
+  breakout_target: "Not stated this week — no fresh all-time-high target; letter remains focused on whether the correction is ending or deepening."
+  measured_move_target: "7,198–7,170 (same as breakdown_target)."
+  deeper_downside_target: "Below 7,170 ('or lower') if the breakdown accelerates, accompanied by expanding new lows, weakening credit, and institutional outflows — no specific further level stated."
+  qqq_warning_level: "$647 (last week's low, per 11/9) still stands, but the 11/10 update adds a tighter near-term framing: QQQ remains under its 200-day MA (~$660-670 per the chart) with 'numerous overhead gaps' and a 'vortex of overhead resistance above $700' — until QQQ reclaims and holds the 200-day MA and works through $700, Kirk calls it 'a dead man walking until proven otherwise,' alongside needing to reclaim its 21-day EMA, 50-day MA, and the October-high AVWAP."
+
+scenarios:
+  - name: Bull
+    probability: 25
+    summary: >-
+      Sustainable recovery. The S&P holds 7,470, reclaims 7,550 then
+      7,620-7,697, and the Nasdaq-100 regains its 200-day average near
+      28,000. Tech/semis price action improves (QQQ clears its 200-day
+      MA and the $700 resistance vortex), breadth strengthens (RSP's
+      cup/handle completes), and a rally's first pullback holds above the
+      prior low. Claude's estimate: post-midterm seasonality (S&P up in
+      all 19 midterm years since 1950, +15.1% avg over 12 months) is a
+      tailwind, but the letter says this doesn't guarantee the near-term
+      trading environment — trimmed 5pts from last week given Kirk's more
+      cautious 11/10 tone ("haven't seen the correction low yet").
+  - name: Base
+    probability: 40
+    summary: >-
+      Oversold bounce without lasting follow-through. Tuesday's pullback
+      gave back only ~17% of Monday's rally and produced a usable higher
+      low (7,470) per the 11/10 decision table — but RSP/breadth strength
+      aside, QQQ is still under its 200-day MA and the bull-trap reversal
+      "remains in play." If rallies keep meeting selling and the
+      strongest names fail to hold gains, this is "another temporary
+      recovery within an ongoing correction" — Kirk's own most-detailed
+      scenario and, per his explicit "haven't seen the correction low
+      yet," the one with the most same-day evidence behind it right now.
+  - name: Bear
+    probability: 35
+    summary: >-
+      Correction deepens. A decisive break below 7,470 that fails to
+      recover is Kirk's own first warning line ("stop increasing exposure,
+      reassess risk"); a further sustained failure of the 7,330 200-day MA
+      opens 7,198-7,170 or lower, alongside continued tech weakness,
+      expanding new lows, weakening credit markets, and further
+      institutional outflows. The 1978 correlation scenario Kirk flags
+      sits under this case. Bumped 5pts from last week: Kirk's own 11/10
+      language ("significant risk," QQQ "a dead man walking") is more
+      cautious than the 11/9 broad-rally framing, even though the index
+      itself gave back only a small fraction of Monday's gain.
+
+decision_map:
+  - condition: "Was the selloff forced liquidation (likely to fade fast) or a fundamental repricing?"
+    read: "Hedge fund gross leverage was near 310% (a five-year high) heading into Thursday's reversal — Kirk's lead theory is that excessive leverage/forced selling, not a change in fundamentals, drove the speed and severity of the decline. But Friday's failure to hold its early intraday bounce shows sellers still willing to use rallies to de-risk. The next rally's durability, and especially its first pullback, will say more than the size of any single rebound."
+  - condition: "S&P 500 vs. its 200-day moving average (~7,325)"
+    read: "Friday's close (7,376.86) sits only ~52 points above the 200-day MA. A decisive break, especially one followed by a failed recovery attempt, opens 7,198-7,170 or lower. A reclaim of 7,490 then a sustained move through 7,620-7,697 would mark genuine repair."
+  - condition: "Technical damage vs. favorable post-midterm seasonality"
+    read: "Since 1950 the S&P has gained in all 19 midterm-election years, averaging +15.1% over the next 12 months (+15.5% when a Republican president faces a Democratic Congress; Nov-Apr averages +14.8%). Kirk is explicit that 'a favorable historical environment doesn't necessarily mean we have a favorable trading environment right now' — tech/semis damage needs to repair before the seasonality case can be trusted."
+  - condition: "The 1978 correlation scenario"
+    read: "Some of last week's price action began resembling the bearish 1978 analog Kirk has referenced in prior issues — not his primary expectation, but 'another reason to respect the correction and remain flexible until the price action improves.'"
+  - condition: "AI-infrastructure political/regulatory risk"
+    read: "State-level permitting restrictions could delay data-center buildout across states covering roughly 45% of planned US capacity. Kirk's view: delays aren't cancellations, especially for projects with financing/power/permits already secured — the longer-term AI capex thesis may be intact even as near-term stock prices reset."
+  - condition: "This week's earnings bellwethers: CoreWeave, Nebius, Cisco, Applied Materials"
+    read: "CoreWeave (Tue) is Kirk's explicit 'barometer' for investor confidence in AI-infrastructure financing/debt sustainability. Nebius (Thu AM), Cisco and Applied Materials (Thu PM close) round out the networking/semi-equipment demand read-through. The real signal isn't the headline numbers but whether good news finally produces rallies that hold, rather than being sold."
+  - condition: "Macro calendar: CPI (Tue), PPI (Fri), Fed's Waller (Tue) and Hammack (Thu)"
+    read: "Futures were pricing roughly a 78% probability of another quarter-point Fed rate hike as of Friday, per the letter. A hotter-than-expected CPI/PPI print could push yields higher and add pressure to growth stocks; a cooler print would help the recovery case."
+  - condition: "Breadth and new-lows count"
+    read: "Kirk wants to see fewer stocks making new lows and a growing number of names building constructive setups. A successful retest of the market's lows accompanied by an increasing number of stocks refusing to make new lows would be an early all-clear signal."
+  - condition: "11/9 update: was Monday's rally broad confirmation or a one-day short squeeze?"
+    read: "QQQ +3.6%, SPY +2.5%, IWM +3.2%, EQAL +2.6%, RSP +2.2%; all 11 S&P sectors higher; 75% of stocks advanced (87 Nasdaq-100 gainers vs 15 decliners); small/mid-caps outperformed. Kirk reads this as supporting the forced-liquidation theory (crowded 'pod shop' deleveraging, not a fundamentals shift) over a narrow short squeeze, since the move wasn't just mega-caps — AMD +13%, LITE +10.7% led. Falling Brent crude (-nearly 6% to $92.57) also eased inflation worry ahead of Tuesday's CPI."
+  - condition: "Kirk's 11/9 tactical decision map (replacing a static scenario split)"
+    read: >-
+      1) Test the waters: small positions in names with improving relative
+      strength/actionable reversals reclaiming support, logical stop below
+      the recent low, sized small — a test, not a commitment. 2) Add on
+      successful retests: only to positions already working if the market
+      holds above last week's lows and builds higher lows — never average
+      down into weakness. 3) Press the advantage: reclaiming key MAs + the
+      October-high AVWAP, breaking prior rally highs, and sustaining gains
+      past the recent 2-3 day pattern, plus improving breadth/semis
+      leadership/falling yields, justifies getting more aggressive. 4)
+      Respect failed setups: a sustained break below SPX 7,507, or QQQ back
+      below its $647 prior week low, is an early warning — honor stops,
+      reduce exposure, be ready to re-enter later. Kirk's own base case
+      remains "a choppy market capable of sharp reversals," not a clean
+      all-clear. Superseded in granularity (not contradicted) by the 11/10
+      table below, which ties the same posture-escalation idea to
+      specific SPX levels instead of a qualitative 4-step ladder.
+  - condition: "Kirk's 11/10 conditional decision table (four specific SPX/Nasdaq levels)"
+    read: >-
+      Explicitly "conditional responses, not four competing forecasts."
+      1) SPX holds ~7,470 (Tuesday's low) and recovers Monday's close area
+      ~7,550 -> tells us the pullback is producing a usable higher low,
+      not just interrupting another decline -> response: consider small
+      entries in individual stocks showing their own strength, with a
+      clear invalidation level. 2) SPX works through 7,620-7,697,
+      participation improves, and the Nasdaq-100 (index, not QQQ-the-ETF)
+      regains its 200-day average near 28,000 -> evidence extends beyond
+      stabilization into substantial technical repair -> response: broader
+      exposure becomes more defensible; add to positions already working
+      rather than indiscriminately buying laggards. 3) SPX loses 7,470 and
+      cannot recover it, particularly alongside renewed breadth
+      deterioration -> Tuesday's encouraging response is failing to
+      develop into follow-through -> response: stop increasing exposure
+      and reassess existing trade risk (a warning, not automatic proof of
+      a new bear-market leg). 4) Selling extends toward the S&P's 200-day
+      average near 7,330 and that area fails on a sustained basis -> the
+      problem is larger than an ordinary pullback within this week's
+      rebound -> response: abandon the near-term recovery assumption and
+      require a new setup rather than defending the old one. Kirk frames
+      the first open question as whether Tuesday's low becomes something
+      buyers build on; overcoming the larger overhead resistance zone
+      remains just as important.
+  - condition: "11/10 update: RSP (equal-weight S&P) relative strength vs. QQQ weakness"
+    read: >-
+      RSP finished Tuesday relatively flat, stayed above its major moving
+      averages, and sits not far from last Thursday's high in what Kirk
+      calls a potentially bullish secondary cup/handle formation — the
+      kind of broad price-action strength he wants to see after a
+      successful 200-day-MA test/retest. QQQ, by contrast, is still
+      attempting its larger bearish double-top reversal play: the
+      throwback to its 200-day MA is "not impressive," price must push
+      back above and hold the 200-day as a first step, then fill numerous
+      overhead gaps and clear the resistance vortex above $700 — until
+      then Kirk calls it "a dead man walking until proven otherwise," with
+      "new bear raids daily." This breadth-vs-tech divergence is the same
+      RSP/QQQ split flagged in prior weeks' validation notes, now given an
+      explicit bullish/bearish technical read on each side.
+  - condition: "11/10 update: No Fed Put — October CPI and Waller's pre-release hawkish marker"
+    read: >-
+      October CPI: headline +0.4%, core +0.3% for a third consecutive
+      month. Fed Governor Christopher Waller said before the release that
+      a core reading around 0.3%+ would justify considering a half-point
+      December hike — a materially more hawkish bar than the prior
+      consensus of further cuts/holds. Fed funds futures as of 11/10 still
+      price only a quarter-point December move, meaning the market hasn't
+      yet repriced to Waller's framing. Friday's PPI is the next test of
+      whether that repricing happens.
+
+watchlist:
+  - ticker: SPY
+    thesis: "S&P 500 proxy. Closed Friday at 7,376.86, just above the critical 200-day MA (~7,325). Reclaiming 7,490 is step one; clearing 7,620-7,697 would mark a genuine repair. A decisive break of 7,325 that fails to recover opens 7,198-7,170 or lower."
+    status: "KEY — defending the 200-day MA"
+  - ticker: QQQ
+    thesis: "Nasdaq 100 proxy — took the harder hit in Thursday's reversal (Nasdaq 100 -6.4%, its worst session since 2020). Per the 11/10 update: still under its 200-day MA, attempting a larger bearish double-top reversal; must reclaim and hold the 200-day, then fill numerous overhead gaps and clear the resistance vortex above $700 (also needs its 21-day EMA, 50-day MA, and October-high AVWAP). Kirk: 'a dead man walking until proven otherwise,' with 'new bear raids daily.' The Nasdaq-100 index (not the ETF) separately needs to regain its 200-day average near 28,000 for the broader decision-table 'technical repair' case."
+    status: "KEY — still under its 200-day MA; Kirk's most bearish-worded name this week"
+  - ticker: RSP
+    thesis: "Equal-weight S&P 500 — added per the 11/10 update. Finished Tuesday relatively flat, held above its major moving averages, and sits close to last Thursday's high in a potentially bullish secondary cup/handle formation. This is the broad-participation strength Kirk wants to see confirming a successful 200-day-MA test/retest, in explicit contrast to QQQ's continued weakness below its own 200-day MA."
+    status: "WATCH — bullish cup/handle forming, confirming breadth strength vs. QQQ"
+  - ticker: "SOXX, SMH"
+    thesis: "Semiconductor ETFs. Technology and semiconductors suffered the most technical damage in the correction per Kirk's own framing (takeaway #3) — the stocks furthest from repair, but also where the biggest rotation-back opportunity could emerge once selling subsides."
+    status: "WATCH — most technically damaged cohort, needs to show repair"
+  - ticker: CRWV
+    thesis: "CoreWeave reports Tuesday — Kirk's explicit barometer for investor confidence in AI-infrastructure financing, debt levels, and expansion sustainability. Strong results with reassuring guidance would help restore AI-trade confidence; continued struggles despite good news would signal deeper concern."
+    status: "KEY — this week's AI-infra confidence barometer"
+  - ticker: NBIS
+    thesis: "Nebius reports Thursday morning, part of the AI-infrastructure earnings read-through alongside CoreWeave, Cisco, and Applied Materials."
+    status: "WATCH — Thursday AM earnings"
+  - ticker: "CSCO, AMAT"
+    thesis: "Cisco and Applied Materials report Thursday after the close — networking equipment and semiconductor manufacturing equipment demand, rounding out the week's AI-infrastructure earnings picture."
+    status: "WATCH — Thursday PM earnings"
+  - ticker: "AMD, LITE"
+    thesis: "Added per the 11/9 update — Monday's standout gainers (+13% and +10.7% respectively) cited by Kirk as evidence the bounce wasn't just mega-caps; both are among the newsletter author's own small trading book names that hit ATR trailing stops the prior week (per w43 cross-reference)."
+    status: "WATCH — leading the bounce, watch for follow-through vs. fade"
+  - ticker: NVDA
+    thesis: "Reports Q3 FY2027 earnings Tuesday 11/17 (per external search 11/11), confirming Kirk's 'next week' framing from the 11/9 update. What was an unverified scandal rumor as of 11/10 (Kirk referenced it skeptically/satirically, 'this generation's Fonzi,' while disclosing he holds NVDA-exposed names) is now a corroborated, developing governance crisis: Reuters/CBS News/CNN report an admitted Jensen Huang affair, a second affair allegation involving a direct report, and a board investigation into whether he was targeted by foreign intelligence, with the board reportedly meeting 11/11 to decide whether to oust him. ~$300-600bn of market cap lost since the story broke 11/9 (sources vary). NVDA was +2.87% intraday in the 11/11 scan (chip-sector rally) but external reports say it fell after-hours once the board-meeting news hit — outcome of the board decision is unresolved as of this data, arriving in the same week as the earnings report."
+    status: "KEY — corroborated CEO-ouster story unresolved; reports 11/17, now a bigger risk than the broader market rally suggests"
+
+validation:
+  as_of: "2026-11-11"
+  concluded_scenario: "Base tilting toward Bull — the strongest confirmation yet of Kirk's 11/10 'press the advantage' row, but not a clean trigger. SPX cash closed 7,619.38 (+1.31%), literally within a point of the 7,620 bottom edge of the decision table's 7,620-7,697 technical-repair zone, on a CoreWeave earnings beat that directly addresses Kirk's explicit AI-infra financing barometer. RSP +0.80% (Stage 2 Markup) extends the breadth-leadership/cup-handle theme: SOXX/SMH +6.01%/+4.82% is the biggest confirmation yet of the tech/semis repair Kirk has been waiting for. But SPY and QQQ are both still reading Stage 3 Distribution in jtrade's own Stage Analysis (no upgrade despite the rally), and the day is overshadowed by a major, well-corroborated breaking story: Nvidia's board reportedly met today to decide whether to oust CEO Jensen Huang amid an admitted affair, a second affair allegation, and an investigation into whether he was targeted by a foreign-intelligence effort (Reuters/CBS News/CNN) — this is the same narrative Kirk's 11/10 letter referenced skeptically/satirically as an unconfirmed rumor; it is now a real, developing governance crisis, unresolved as of this writing, with ~$300-600bn of NVDA market cap already lost since the story broke 11/9. NVDA itself was +2.87% intraday in today's scan (chip-sector rally outweighing the headline during the regular session) but multiple outlets report it fell after-hours once the board-meeting news hit — not yet reflected in jtrade's close-based pricing."
+  concluded_note: >-
+    IB Gateway connected (account U1169748, net liquidation $6,499.79,
+    cash $6,417.15 — unchanged to the cent from 11/10, confirming no
+    trades executed since then). run_scan at 2026-11-11 19:39:59: 205
+    symbols screened, 0 buy / 2 sell signals, 0 actionable proposals, 0
+    dropped. Both sell signals (FEZ, SPEU — Eurozone/Europe equity ETFs)
+    are monitor-only/no-position tickers and generated no order
+    proposal. list_pending_orders confirms an empty queue (nothing
+    carried over from 11/10).
+
+    Position review: still just 1 position (IHAK, 1.2 sh @ $69.13575
+    avg cost), unchanged since 11/8 — no closures. IHAK closed $69.23
+    (+1.81%) vs. $69.13575 avg cost: +0.13%, back **in the money**
+    (barely) after 11/10's -1.64% OTM reading.
+
+    Today's rally cross-checked cleanly against external reporting
+    (Reuters/TheStreet/Fool/CNBC): S&P 500 7,619.38 (+1.31%) vs.
+    jtrade's SPY +1.32%; Nasdaq Composite 25,466.19 (+1.60%) vs. QQQ
+    +2.31% (QQQ outpaced the Composite, consistent with semis leading);
+    Dow 52,486.49 (+0.49%) vs. DIA +0.52% — all within rounding, a
+    clean validation of the scan against real closes. CoreWeave surged
+    +24.7% (external; CRWV remains outside jtrade's 205-symbol universe,
+    standing gap) on a Q3 revenue beat ($3.661B vs. ~$3.54B expected,
+    despite a $709M net loss) that eased AI-infrastructure financing
+    fears — a bullish resolution of the exact barometer question Kirk's
+    original w46 issue flagged CoreWeave's earnings as. The S&P
+    technology sector was the best-performing of 11 S&P sectors
+    (external: ~+4%; jtrade's XLK +3.23% is the closest in-universe
+    match), and breadth was strong (external: 17 new 52-week highs, 0
+    new lows). SOXX +6.01%/SMH +4.82% in jtrade's own data confirm this
+    at the semis level; SOXX's Stage (4 · Decline) and 200-day SMA
+    readings remain corrupted by the October stock-split lookback
+    artifact flagged in prior weeks — only the daily % change is
+    reliable there. RSP +0.80% (Stage 2 Markup) and XLF +0.58% continue
+    the value/breadth leadership theme from the newsletters, and match
+    Kirk's 11/10 description of RSP forming a bullish cup/handle.
+
+    VIX and the 10-year yield could not be confirmed for today from web
+    search (results returned only stale or conflicting figures from
+    other dates) — flagged as a gap rather than reused from a prior day,
+    same standing issue as several past sessions.
+
+    Nebius (NBIS)/Cisco (CSCO)/Applied Materials (AMAT) earnings dates
+    are genuinely conflicting across sources found today (one dates
+    NBIS to 11/11, another to 11/17; the map's working assumption from
+    the original newsletter — Thursday 11/12 for all three — is kept
+    pending clearer confirmation). CRWV/NBIS/CSCO/AMAT remain outside
+    jtrade's 205-symbol universe (standing gap), so their earnings
+    reactions have to be cross-checked externally, same as past weeks.
+  premises:
+    - label: "S&P 500 vs. the 11/10 decision table's 7,620-7,697 'technical repair' zone"
+      lean: bullish
+      detail: "SPX cash closed 7,619.38 (+1.31%), about a point below the 7,620 bottom edge of the zone Kirk's table says would mean 'evidence extends beyond stabilization into substantial technical repair.' Extremely close to triggering — tomorrow's open/close is the clean test."
+    - label: "CoreWeave earnings — Kirk's explicit AI-infra financing confidence barometer"
+      lean: bullish
+      detail: "CRWV +24.7% on a Q3 revenue beat ($3.661B vs. ~$3.54B est.) despite a $709M net loss — the market read this as confidence-restoring for AI-infrastructure financing sustainability, the exact question Kirk flagged this ticker as the barometer for in the original w46 issue."
+    - label: "Nvidia leadership crisis — now corroborated, not just a rumor"
+      lean: bearish
+      detail: "Reuters/CBS News/CNN report Nvidia's board met 11/11 to decide whether to oust CEO Jensen Huang, following his admitted affair, a second affair allegation involving a direct report, and an investigation into whether he was targeted by foreign intelligence. ~$300-600bn of market cap already lost since the story broke 11/9 (sources vary on the figure). Outcome of the board meeting is unresolved as of this data. This is a materially bigger, more concrete risk than the 'unverified scandal rumor' framing used in prior sessions and in Kirk's own 11/10 letter."
+    - label: "QQQ/semis technical repair — directionally strong but incomplete"
+      lean: bullish
+      detail: "QQQ +2.31%, SOXX +6.01%, SMH +4.82%, XLK +3.23% (best S&P sector) all point the direction Kirk wants, but QQQ's Stage reading is still '3 Distribution' in jtrade's own analysis (no upgrade yet), and this data doesn't confirm whether QQQ has cleared its 200-day MA / the $700 resistance vortex / the Nasdaq-100 index's 200-day ~28,000 level the 11/10 update set as the bar."
+    - label: "RSP cup/handle and breadth leadership continue to build"
+      lean: bullish
+      detail: "RSP +0.80%, Stage 2 Markup — consistent with Kirk's 11/10 description of a 'potentially bullish secondary cup/handle formation.' External reports of 17 new 52-week highs / 0 new lows corroborate broadening participation, not just mega-cap/semis concentration."
+    - label: "Portfolio posture: IHAK back (barely) in the money, no closures"
+      lean: neutral
+      detail: "Still 1 position (IHAK), unchanged since 11/8. IHAK +0.13% ITM today (vs. -1.64% OTM on 11/10) — tracking the broad rally but still essentially break-even on a 1.2-share position. Net liquidation and cash unchanged to the cent from 11/10, confirming no trades executed in between."
+    - label: "Scan signals: quiet again despite the rally, no actionable proposals"
+      lean: neutral
+      detail: "0 buy / 2 sell (FEZ, SPEU — Europe-equity ETFs, both monitor-only, no position) / 0 dropped. No pending orders carried over or lost."
+  next_catalysts:
+    - "Resolution of the Nvidia board's decision on CEO Jensen Huang's future — unresolved as of this data, and the single biggest wildcard overshadowing an otherwise bullish day."
+    - "Whether SPX follows through above 7,620-7,697 tomorrow (confirming Kirk's 'technical repair' row) or fades back toward 7,470/7,330 (the table's warning/failure rows)."
+    - "Nebius (NBIS)/Cisco (CSCO)/Applied Materials (AMAT) earnings — exact dates unconfirmed this session (conflicting 11/11 vs. 11/12 vs. 11/17 reports found); still expected this week per the original newsletter."
+    - "Friday 11/13: PPI report — the next test of the hawkish CPI/Waller narrative from the 11/10 update."
+    - "Whether QQQ clears its 200-day MA and the $700 resistance vortex, and whether the Nasdaq-100 index regains its 200-day average near 28,000."
+    - "Nvidia's own Q3 FY2027 earnings, now confirmed for Tuesday 11/17 (per external search), arriving in the middle of the CEO-crisis story."

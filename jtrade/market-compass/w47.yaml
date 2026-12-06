@@ -1,0 +1,271 @@
+source:
+  title: "Oversold Bounce Experiences Resistance"
+  author: "C.E. Kirk — Kirk's Opportunities"
+  published: "2026-11-14"
+  url: "https://kirksopportunities.com/p/oversold-bounce-experiences-resistance"
+  week_label: "w47"
+
+# w47 (file: w47_marketCompass_part_a.pdf, 17 pages). After four
+# consecutive losing weeks, the S&P gained 2.5% but ran into resistance
+# without the strong, sustained follow-through Kirk wants to call the
+# correction over. Positives: RSP (equal-weight) moved back near its
+# highs — broader participation beyond mega-cap tech, with healthcare,
+# staples and other groups attracting buyers; corporate earnings strong
+# (454 S&P cos reported, 84% beat EPS, 65% beat revenue; rev growth
+# ~13.4%, EPS growth ~27.4%). Negatives: tech/Nasdaq 100/Nasdaq Composite
+# closed a 2nd straight week below their 200-day MAs; October CPI +0.4%
+# MoM (core +0.3%, a 3rd straight month); PPI +0.3% MoM but +6.5% YoY
+# (highest since Nov 2022); 10Y yield ~5.14-5.15% by Friday 11/13 (+28bp
+# wk/wk), markets now pricing a Dec hike as a near-certainty. Sequence
+# Kirk reiterates: oil -> inflation -> Fed -> yields -> valuations ->
+# breadth -> price.
+#
+# Nvidia: the affair/foreign-intelligence-targeting scandal (Jensen Huang
+# disclosed an extramarital affair; reports linked him to a woman US
+# officials suspected of working for Chinese intelligence) escalated from
+# an 11/8 board statement of confidence to an outright resignation.
+# CONFIRMED via SEC 8-K (nvda-20261111, filed 11/12): the board accepted
+# Huang's resignation as President/CEO/director effective 11/11; CFO
+# Colette Kress named interim CEO (keeps the CFO title during the
+# search); Harvey C. Jones became the board's first-ever independent
+# chair. Kirk's own view (explicit, not neutral reporting): he thinks the
+# board made a mistake accepting the resignation rather than "circling
+# the wagons" pending the investigation's outcome, draws an explicit
+# parallel to Apple firing Steve Jobs in 1985 (Apple nearly went bankrupt
+# by 1997 before Jobs's return), and worries that if the China-intel
+# angle is real, ousting the industry's most influential executive is
+# exactly the outcome Beijing would want — "we may have helped deliver
+# that disruption ourselves." NVDA reports Q3 FY2027 Tuesday 11/17 after
+# the close (~4:20pm ET, call 5pm ET) — its first earnings call without
+# Huang. Kirk frames the ~40% drawdown as possibly enough to price in the
+# known negatives; the real test is whether buyers hold gains and build
+# higher lows afterward.
+#
+# Kirk remains 100% cash in his own trading portfolio (explicitly NOT
+# advising long-term diversified passive portfolios move to cash over
+# this correction — primary uptrends "still intact"). If price action
+# improves he'd rebuild unleveraged first through QQQ/SPY/RSP; RSP is
+# forming a third cup-and-handle pattern ahead of a potential breakout.
+# He's watching Dell and Lumentum specifically for whether rebounds
+# around their 200-day MAs can hold and gather strength as the
+# tech-recovery tell.
+#
+# *** Same-day correction (2026-11-16, this session's own validation
+# pass): the letter's own numbers (built off Friday 11/13's close of
+# 7,561.67) were already stale by Monday's close. A sharp, broad
+# tech-led selloff hit today — see validation below — that breached the
+# newsletter's own 7,500-7,470 "near-term support" line and pushed SPX
+# toward (not yet through) the 7,350 Nov-5-low line one trading day
+# before Nvidia's first post-Huang earnings report. ***
+
+map:
+  range_high: "7,600–7,620 (first resistance zone, per Kirk's own SPX decision-levels table); above that 7,653 (this week's — i.e. w46's — intraday high), then about 7,716 (the November 4 high). Reclaiming and holding 7,600-7,620 would 'support small tests in strong stocks'; clearing 7,653 with a higher low would 'improve the recovery's credibility'; a sustained move above 7,716 would 'challenge a more important lower high.'"
+  range_low: "7,500–7,470 (near-term support area) — Kirk's own table: 'a failed defense would weaken the rebound and argue for reducing risk.' Friday 11/13's close (7,561.67) sat inside this zone, below the 7,600-7,620 resistance test."
+  breakdown_target: "About 7,350 (the November 5 selloff low) — 'a sustained break would materially damage the rally attempt.' No further number stated below this if it fails."
+  breakout_target: "Not stated this week — Kirk's SPX weekly AVWAP chart raises (without assigning a number) a long-shot scenario where a third successful bear-trap reversal extends the uptrend to new highs; otherwise 'another move lower like the chart shows.'"
+  measured_move_target: "Same as breakdown_target: ~7,350, with the implication of 'or lower' if that fails on a sustained basis (no further specific level given)."
+  deeper_downside_target: "Not specified this week — if 7,350 fails, Kirk gives no further number, unlike some prior weeks' 7,198-7,170 projections."
+  qqq_warning_level: "No specific dollar level restated this week (prior weeks' $647/$700 framing dropped). Kirk's QQQ weekly-AVWAP chart shows the same 3-pullback pattern as SPX, 'under heavy fire,' with the same open question of a 3rd bear-trap reversal vs. a deeper move; he frames the correction as 'already deep enough to support a more powerful reversal now rather than later' as the bull case. His named tells for tech repair are Dell and Lumentum holding/building off their 200-day MAs, plus the Nasdaq Composite/100/semis indexes reclaiming and then defending their 200-day MAs."
+
+scenarios:
+  - name: Bull
+    probability: 25
+    summary: >-
+      SPX holds above 7,600-7,620, clears the weekly high near 7,653, and
+      establishes a higher low as participation improves. Kirk's own
+      stated response: start small and add only to positions making
+      progress. (Kirk's own stated weight this week, not Claude's
+      estimate — a change from the last two issues, which gave no
+      numeric split.)
+  - name: Base
+    probability: 45
+    summary: >-
+      Volatile consolidation, roughly 7,470-7,675, with rotating
+      leadership and uneven earnings reactions. Kirk's own stated
+      response: favor exceptional setups and preserve flexibility.
+  - name: Bear
+    probability: 30
+    summary: >-
+      SPX loses 7,470, AI weakness spreads, and yields or credit
+      conditions worsen. Kirk's own stated response: reduce exposure and
+      prepare for another test near 7,350. (See validation — this is the
+      scenario today's 11/16 session most resembles, even though Kirk's
+      letter assigned it only 30% two days before the close that
+      triggered its own stated condition.)
+
+decision_map:
+  - condition: "About 7,716 — the November 4 high"
+    read: "A sustained move above it would challenge a more important lower high."
+  - condition: "About 7,653 — this week's (w46's) intraday high"
+    read: "Clearing it, then holding a higher low, would improve the recovery's credibility."
+  - condition: "7,600–7,620 — first resistance zone"
+    read: "Reclaiming and holding this zone would support small tests in strong stocks."
+  - condition: "7,561.67 — Friday 11/13 close"
+    read: "The market begins the new week below its first resistance test. (Superseded one trading day later — see validation: Monday 11/16 closed well below this, at ~7,416.6.)"
+  - condition: "7,500–7,470 — near-term support area"
+    read: "A failed defense would weaken the rebound and argue for reducing risk. (Breached 11/16 — SPX closed at ~7,416.6, below this entire zone.)"
+  - condition: "About 7,350 — the November 5 selloff low"
+    read: "A sustained break would materially damage the rally attempt. Not yet reached as of 11/16's close (~7,416.6), but the day's -1.92% move closed the gap meaningfully."
+  - condition: "Technology's 2nd straight week below its 200-day MAs"
+    read: "The Nasdaq Composite, Nasdaq 100, and semiconductor indexes all ended a second consecutive week under their respective 200-day moving averages. Kirk: the market-cap-weighted indexes face a 'substantial obstacle' to sustained upside while this leadership group is still under attack, even though broader (RSP-led) participation is encouraging."
+  - condition: "Breadth test: can broader (non-tech) strength produce actionable new bullish plays?"
+    read: "Kirk wants financials/industrials/other groups to keep advancing while technology stabilizes — strength concentrated only in defensive names would mean investors are still seeking shelter. The test for tech specifically: reclaim the 200-day MAs, then defend those gains through the next pullback (repeatedly reclaiming and falling back below would mean sellers still have the upper hand)."
+  - condition: "Nvidia's leadership crisis, now resolved (he's out) but with the market reaction still pending"
+    read: "Jensen Huang's resignation (SEC-confirmed, effective 11/11) removes the uncertainty of whether he'd stay, but Kirk thinks the board's choice to accept it was itself a mistake, draws the Steve Jobs/Apple-1985 parallel, and flags the China-intelligence angle as a possible foreign-policy win for Beijing if the allegations are real. NVDA's first earnings call without him (Tue 11/17 after close) is the next concrete test — Kirk wants to see gains hold and higher lows build, not just a one-day pop."
+  - condition: "Inflation/yields sequence: oil -> inflation -> Fed -> yields -> valuations -> breadth -> price"
+    read: "October CPI +0.4% MoM (core +0.3%); PPI +0.3% MoM but +6.5% YoY, highest since Nov 2022. 10Y yield ~5.14-5.15% by Friday 11/13 (+28bp on the week) — markets fully pricing a December hike. Kirk: balance-sheet strength (self-funded growth vs. debt-dependent growth) matters more at these yields; strong demand alone doesn't offset interest expense/dilution."
+  - condition: "Earnings strength vs. stock reaction ('sell the good news')"
+    read: "454 S&P 500 companies reported: 84% beat EPS estimates, 65% beat revenue; revenue growth ~13.4%, earnings growth ~27.4% — strong fundamentals that have NOT been enough to prevent selling in the market's most important leadership groups. Kirk: watch the reaction as closely as the result; earnings season winding down is 'probably a net positive' given this season's tendency to punish good news."
+  - condition: "Next week's catalyst calendar (Kirk's own table)"
+    read: >-
+      Mon 11/16: Empire State mfg index, 13F deadline (describes 9/30
+      positions, not current holdings), Baidu/Tyson earnings. Tue 11/17:
+      retail sales 8:30am ET, industrial production, Home Depot/Disney
+      earnings, NVDA after close, Nike presentations, Microsoft Ignite
+      begins — tests consumer resilience, AI demand, and whether good
+      news can produce gains that hold. Wed 11/18: housing starts/
+      permits, Fed minutes 2pm ET, Lowe's/Target/TJX/Palo Alto Networks
+      earnings, expected Anthropic IPO pricing — tests housing
+      sensitivity, retail margins, enterprise AI demand, and the policy
+      debate. Thu 11/19: jobless claims, Philly Fed survey, Walmart/
+      Alibaba/PDD/Williams-Sonoma/Ross/Gap earnings, expected Anthropic
+      debut, GTA VI launch — tests labor conditions, holiday demand,
+      appetite for new AI equity, and Take-Two's launch execution. Fri
+      11/20: final Michigan consumer sentiment, BJ's Wholesale earnings,
+      Sandisk 8-for-1-split-adjusted trading begins — tests inflation
+      expectations and whether the week's gains survive.
+  - condition: "Kirk's own positioning and plan"
+    read: "100% cash in his trading portfolio; would start unleveraged (QQQ/SPY/RSP) if price action improves, adding leverage only once sustained follow-through is proven. Explicitly distinguishes this defensive trading posture from long-term diversified passive portfolios, which he does NOT think this correction alone justifies moving to cash (primary uptrends 'still intact'). Watching Dell and Lumentum's 200-day-MA rebounds as the clearest tech-recovery tell."
+
+watchlist:
+  - ticker: SPY
+    thesis: "S&P 500 proxy. Kirk's own decision table (built off Friday 11/13's close of 7,561.67) sets 7,600-7,620 as first resistance, 7,500-7,470 as near-term support (a failed defense argues for reducing risk), and ~7,350 (the Nov 5 low) as the level whose sustained break would materially damage the rally attempt. See validation: Monday 11/16 breached the entire 7,500-7,470 support zone."
+    status: "KEY — broke the newsletter's own near-term support zone on 11/16"
+  - ticker: QQQ
+    thesis: "Nasdaq 100 proxy — closed a 2nd straight week below its 200-day MA alongside the Nasdaq Composite and semis. Kirk's weekly AVWAP chart shows the same repeating pattern as SPX (now a 3rd potential bear-trap-reversal setup, no number attached) and argues the correction may already be 'deep enough to support a more powerful reversal now rather than later.'"
+    status: "KEY — still under its 200-day MA; hit hardest again on 11/16"
+  - ticker: RSP
+    thesis: "Equal-weight S&P. This week's most encouraging development per Kirk — moved back near its highs on broad (non-mega-cap-tech) buying; forming a third cup-and-handle pattern ahead of a potential breakout. Kirk's preferred first rebuilding vehicle alongside QQQ/SPY if price action improves."
+    status: "WATCH — bullish 3rd cup/handle attempt, breadth leadership"
+  - ticker: "SOXX, SMH"
+    thesis: "Semiconductor ETFs — the cohort with the most technical damage (2nd straight week below 200-day MAs). Kirk's framing: the furthest from repair, but also where the biggest rotation-back opportunity could emerge once selling subsides."
+    status: "WATCH — most technically damaged cohort, needs to show repair"
+  - ticker: NVDA
+    thesis: "Reported Q3 FY2027 Tuesday 11/17 after the close — its first earnings call without founder/CEO Jensen Huang (resigned effective 11/11; CFO Colette Kress is interim CEO and presented the call). Beat on both lines: adjusted EPS $2.68 vs. $2.47 est., revenue $115.8B vs. $108.85B est. (roughly doubled YoY); next-quarter guidance ~$130B ±3% (~12% sequential growth at the midpoint). Stock rose in after-hours trading (external reports range +2% to +5%, off a $155.46 regular-session close) — a real but not spectacular reaction given options had priced in an ~8% post-earnings move, and NVDA had slumped ~25% in November coming in. Kirk's own stated test — do buyers hold the gain and build a higher low over the next few sessions, not just pop on the print — is now the thing to watch."
+    status: "WATCH — beat-and-guide-up delivered; whether the after-hours gain holds through Wednesday's session is the real test"
+  - ticker: "DELL, LITE"
+    thesis: "Kirk's explicitly named 'existing leaders' to watch for whether rebounds around their 200-day moving averages can hold and gather strength — his stated bar for 'stronger evidence the correction is over.' (LITE also carried over from the newsletter author's own small trading book, flagged in prior weeks.)"
+    status: "WATCH — 200-day MA rebound is Kirk's own tech-recovery tell"
+  - ticker: "HD, LOW, WMT, TGT, TJX, ROST, GPS"
+    thesis: "Retail earnings (Tue-Thu) plus Tuesday's retail sales report put the consumer in focus. Home Depot/Lowe's read on housing-related spending; Walmart/Target/TJX/Ross/Gap on household budgets and holiday demand. Kirk: strong sales propped up by heavy discounting would send a different message than strong sales with resilient margins."
+    status: "WATCH — consumer-spending/holiday-demand test"
+  - ticker: "Anthropic (expected ticker ANT)"
+    thesis: "IPO debut expected Thursday 11/19 (pricing expected Wednesday night 11/18, per same-day 11/16 reporting); preliminary terms ~825M shares priced $70-78 (~$58-64B raise). Kirk: a substantial test of investor appetite for AI exposure — watch whether it draws fresh capital into the industry or pulls money from existing AI names, and especially the price action AFTER the open (he cites SpaceX's debut this year as the cautionary comparison), not just an enthusiastic first print."
+    status: "WATCH — AI-capital-appetite test, timing on track as of 11/16"
+  - ticker: SNDK
+    thesis: "Sandisk's 8-for-1 stock split — split-adjusted trading begins Friday 11/20. Kirk flags it as worth watching, no specific thesis stated."
+    status: "WATCH — stock-split mechanics, Friday 11/20"
+  - ticker: TTWO
+    thesis: "Grand Theft Auto VI launches Thursday 11/19 — tests expectations already built into the stock, per Kirk."
+    status: "WATCH — GTA VI launch-day reaction"
+
+validation:
+  as_of: "2026-11-17"
+  concluded_scenario: "Bear — the clearest trigger yet, now a confirmed fact rather than a risk. SPX closed at 7,340.53 (-1%, AP-sourced), DECISIVELY BELOW the ~7,350 November-5-low line Kirk's own decision table flagged as the level whose sustained break would 'materially damage the rally attempt' — a 5-month low for the index, and a second straight session where the letter's own stated Bear condition ('SPX loses 7,470... reduce exposure and prepare for another test near 7,350') is now literally true rather than hypothetical. Week-to-date the S&P is down 2.9%, the Dow down 3%. This happened on the same day Nvidia delivered a genuine beat-and-raise in its first earnings report without Jensen Huang — the stock rose after hours — which argues the selloff's drivers (software-multiple compression, chip-export policy, broad de-risking) are now bigger than the single-name AI-leadership story that dominated the last two checks."
+  concluded_note: >-
+    IB Gateway connected (account U1169748, net liquidation $6,494.37,
+    cash $6,494.37 — cash now equals net liquidation exactly, confirming
+    zero open positions). Full 205-symbol scan at 2026-11-17 18:56:53: 0
+    buy / 5 sell signals, 0 actionable, 4 reference-only (XLI, DTCR, TNA,
+    MIDU — none held, no action needed; a 5th Sell, IWC, is monitor-only
+    and never reaches the order queue). Yesterday's unapproved ESPO buy
+    proposal did not survive to this scan — it was silently dropped per
+    the standing pending-orders-overwrite behavior, but checking today's
+    data shows ESPO's own setup also reverted to Stage 1 Accumulation
+    (Hold) today, so this wasn't purely a process loss; the signal itself
+    likely would not have re-qualified today given the broader selloff.
+
+    **Position review — IHAK was closed.** `get_positions` now returns
+    empty; yesterday's only holding (IHAK, 1.2 sh @ $69.13575 avg cost)
+    is gone. Cash rose from $6,417.15 to $6,494.37 (+$77.22) while net
+    liquidation barely moved ($6,498.35 -> $6,494.37), consistent with a
+    closing sale around ~$64.35/share — a realized loss of roughly 7% vs.
+    avg cost. No trade-history MCP tool exists to confirm the exact fill
+    or whether this was jtrade's own bracket-order protective stop firing
+    versus a manual exit. **This is the third such closure in recent
+    weeks during a broad selloff session** (after TQQQ on 10/22 and FNGS
+    on 10/23) — flagged directly to the user per the standing note that a
+    third occurrence should be raised explicitly, since the pattern now
+    looks more like a systematic feature of how positions behave in
+    down-trending sessions than coincidence, and it still can't be
+    attributed with the tools available.
+
+    Today's scan cross-checked cleanly against independent external
+    reporting (AP-sourced index closes, corroborated across the Motley
+    Fool/Fool.com, 247wallst, and other Nov-17-dated pieces; one Yahoo
+    article's figures for "Nov 17" were internally inconsistent with its
+    own ticker sidebar and matched YESTERDAY's 11/16 closes almost
+    exactly — treated as a dating error in that source, not used): S&P
+    500 7,340.53 (-1%) vs. jtrade's SPY -1.01%; Nasdaq Composite 24,328.38
+    (-0.7%) vs. jtrade's QQQ -0.73%; Dow 50,759.42 (-1.6%) vs. jtrade's
+    DIA -1.62%; Russell 2000 2,701.87 (-1.5%) vs. jtrade's IWM -1.43% —
+    all within a few hundredths of a point of external figures, an
+    unusually tight validation. NVDA closed the regular session at
+    $155.46 (-0.44% per jtrade, matching external reporting's "$155.46
+    close" exactly) ahead of reporting Q3 FY2027 after the bell: beat on
+    both lines (adjusted EPS $2.68 vs. $2.47 est.; revenue $115.8B vs.
+    $108.85B est., roughly doubling YoY) with next-quarter guidance
+    ~$130B +/-3%. External sources show the stock up in after-hours
+    trading, with the exact size disputed across sources (roughly +2% to
+    +5%) — smaller than the ~8% move options had priced in, but a real
+    beat-and-hold reaction rather than a "sell the good news" outcome,
+    CFO/interim-CEO Colette Kress's first call in the role.
+
+    Context for today's decline: the S&P hit a five-month low; software
+    stocks led the slide (external reporting flags Salesforce -9%,
+    alongside Intuit and ServiceNow) rather than semis specifically —
+    SOXX and SMH were comparatively calm today (SOXX +0.17%, SMH -0.39%
+    per jtrade) after Monday's much sharper -5% moves, suggesting
+    yesterday's AI-capex-forecast shock was already mostly priced in.
+    XLK (Technology, jtrade) was -0.91%, in line with the broader market
+    rather than a standout laggard today. RSP -1.45% (jtrade) — this
+    time tracking roughly in line with SPY -1.01%/QQQ -0.73% rather than
+    meaningfully outperforming, a softening of the breadth-divergence
+    theme from Monday. Neither VIX nor the 10-year Treasury yield could
+    be confirmed for today's close from the searches run this session —
+    carried forward as a standing gap, same as 11/16. Retail-earnings
+    reactions (Home Depot, Disney, both reporting today per the
+    newsletter's calendar) and the day's retail-sales report were not
+    found in today's searches either — another standing gap for next
+    check. Anthropic's IPO timing could not be pinned down precisely
+    today: sources now put pricing anywhere from 11/18 through the
+    week of 11/23, debut potentially 11/19-11/24 — looser than
+    yesterday's "pricing 11/18, debut 11/19" read, worth re-confirming
+    next session rather than treating as settled.
+  premises:
+    - label: "SPX closed below the newsletter's own ~7,350 breakdown level — the Bear scenario's trigger condition is now literally true"
+      lean: bearish
+      detail: "S&P 500 closed 7,340.53 (-1%), a 5-month low, decisively through the level Kirk's own decision table said would 'materially damage the rally attempt' if sustained. This is the second straight session of escalating confirmation of the Bear scenario (30% weight in the 11/14 letter) rather than a one-day overshoot that recovered."
+    - label: "Nvidia delivered a genuine beat-and-raise in its first post-Huang earnings call"
+      lean: bullish
+      detail: "EPS $2.68 vs. $2.47 est., revenue $115.8B vs. $108.85B est. (~doubled YoY), next-quarter guidance ~$130B +/-3%. Stock rose after hours (sources disagree on magnitude, roughly +2-5%) off a $155.46 close. This is exactly the kind of result Kirk said would need to 'hold' rather than get sold — the first encouraging data point in an otherwise bearish session, though the after-hours gain's durability through Wednesday's regular session is still unconfirmed."
+    - label: "The selloff's center of gravity shifted away from semis/AI-capex toward software and broad de-risking"
+      lean: bearish
+      detail: "SOXX/SMH were comparatively flat today (+0.17%/-0.39%) after Monday's -5%+ moves, while external reporting flags software names (Salesforce -9%, Intuit, ServiceNow) as today's steepest decliners and XLK was only in line with the broader market (-0.91%). This argues today's damage is broader-based than a pure AI-infrastructure story, which is a worse signal for the 'oversold bounce' thesis than a narrow continuation of Monday's specific drivers would have been."
+    - label: "Portfolio: IHAK closed — the third closure-during-a-selloff in recent weeks"
+      lean: neutral
+      detail: "Zero open positions (cash = net liquidation exactly). IHAK's 1.2 sh (avg cost $69.13575) appear to have been sold around ~$64.35/share, a ~7% realized loss — likely jtrade's own bracket-order protective stop given the pattern, but unconfirmed (no trade-history tool). Matches TQQQ (10/22) and FNGS (10/23) as the third such instance; flagged directly to the user per standing practice rather than treated as a routine note."
+    - label: "RSP's breadth-leadership edge softened today"
+      lean: neutral
+      detail: "RSP -1.45% today, roughly matching or slightly underperforming SPY (-1.01%)/QQQ (-0.73%) rather than outperforming as it had on 11/16 and in prior weeks. One session is not enough to call the divergence theme over, but it's no longer confirming cleanly."
+    - label: "Scan signal: quiet session, nothing actionable"
+      lean: neutral
+      detail: "0 buy / 5 sell (XLI, DTCR, TNA, MIDU reference-only; IWC monitor-only) — no position held in any, so nothing needs approval or action this session. Yesterday's ESPO buy proposal lapsed (process-dropped by the scan overwrite, and separately no longer qualified today given ESPO's own reversion to Stage 1 Hold)."
+  next_catalysts:
+    - "Whether NVDA's after-hours gain holds through Wednesday 11/18's regular session — Kirk's own explicit test (hold the gain, build a higher low) now has its first real data point."
+    - "Whether SPX finds support somewhere below 7,340 or extends the breakdown further — the newsletter's own framework has no stated number below the ~7,350 level that just failed, so this is now unmapped territory relative to the w47 letter."
+    - "Fed minutes (October meeting), Wednesday 11/18, 2pm ET — bond-market reaction likely matters more than the text itself."
+    - "Anthropic's IPO pricing/debut — timing loosened in today's sources (roughly 11/18-11/24 window); needs re-confirmation next session."
+    - "Whether today's software-led weakness (Salesforce, Intuit, ServiceNow per external reporting) is a one-day event or a second, distinct selloff driver alongside the AI-capex/semis story from Monday."
+    - "VIX and 10-year Treasury yield closes for 11/17 — not found this session, a standing gap across the last two checks."
+    - "Home Depot/Disney earnings and today's retail sales report — on the newsletter's calendar for today but not found in this session's searches; still a gap."

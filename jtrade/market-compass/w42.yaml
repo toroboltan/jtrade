@@ -1,0 +1,170 @@
+source:
+  title: "What the Market Didn't Do Last Week"
+  author: "C.E. Kirk — Kirk's Opportunities"
+  published: "2026-10-11"
+  url: "https://kirksopportunities.com/"
+  week_label: "w42"
+
+# w42 reverts to the S&P 500 range-map format (w40's style), after w41's QQQ-centric
+# "Part A" issue. Map levels are S&P 500 cash-index levels. Like w41, this issue states
+# no scenario probabilities — the 50/30/20 split below is Claude's estimate.
+map:
+  breakdown_target: "7,507 (September low; first important support)"
+  range_low: "7,507 (lower bound of the 'boxes' the author is trading: failed breakouts above 7,816, failed breakdowns holding above 7,507)"
+  range_high: "7,816 (August high; briefly broken intraday last Tuesday, then an island-gap bull trap and a bear-trap reversal both failed to hold)"
+  breakout_target: "8,003 (existing range breakout continuation)"
+  measured_move_target: "8,035 / 8,057 (inverse head-and-shoulders targets; right shoulder substantially complete)"
+  deeper_downside_target: "7,237 (June low; the larger structural reference point if 7,507 breaks)"
+
+scenarios:
+  - name: Bull
+    probability: 40
+    summary: >-
+      Buyers reclaim the August high near 7,816 with sustained follow-through,
+      semiconductors defend their recent breakout support and rising 21-day EMA
+      (~$600 on SMH), and this week's earnings reactions (banks first, then ASML/TSM)
+      help sustain last week's improvement in participation — RSP +1.6%, ending seven
+      straight losing weeks, with 9 of 11 S&P sectors higher. That would bring the
+      8,000-8,057 upside targets (range breakout to 8,003, inverse H&S to 8,035/8,057)
+      back into focus. Probabilities are Claude's estimate; the newsletter gives none.
+  - name: Sideways
+    probability: 40
+    summary: >-
+      Another breakout attempt above 7,816 fails, but sellers are again unable to
+      produce sustained downside follow-through below 7,507 — the same pattern seen
+      twice last week (an island-gap bull trap after Tuesday's breakout, then another
+      bear-trap reversal into the weekend). The author's own base case: choppy,
+      trap-prone trading continues, and patience/position sizing matter more than
+      directional conviction. Leveraged ETFs (his UPRO/TQQQ anchors) are "less
+      forgiving" in this environment than individual stocks.
+  - name: Bear
+    probability: 20
+    summary: >-
+      Rallies begin failing more consistently, semiconductor weakness deepens below
+      the ~$600 SMH support (PHLX Semi Index was -4.3% last week on resurfaced AI-capex
+      doubts), and the S&P 500 breaks 7,507 without quickly recovering. A sustained
+      move below 7,507 is "meaningful deterioration" per the author, with the June low
+      near 7,237 as the larger structural reference point. The 10-year holding near its
+      new highs (5.36% intraday Wednesday, 5.24% by week's end) and continued
+      Iran/Hormuz oil volatility are the macro risks that could feed this.
+
+decision_map:
+  - condition: "S&P 500 range: breakout (7,816) vs. breakdown (7,507), upside targets 8,003/8,035/8,057, deeper support 7,237"
+    read: "The S&P climbed back toward the August high (~7,816) and briefly broke above it last Tuesday, substantially completing the right shoulder of an inverse head-and-shoulders (targets ~8,035/8,057). The breakout failed via an island-gap bull-trap reversal; later in the week sellers tried the downside and that failed too (another bear-trap reversal). The author's 'boxes' framing: as long as the market defends 7,507 and avoids a sequence of lower highs/lows, it's premature to call a top. A sustained break below 7,507 would be meaningful deterioration, with 7,237 (June low) as the next structural level."
+  - condition: "Breadth: equal-weight (RSP) and sector rotation after 7 losing weeks"
+    read: "RSP gained +1.6% last week, ending seven consecutive losing weeks (~-7% decline), with 9 of 11 S&P sectors higher — consumer staples +4.0%, utilities +3.9%, energy +3.6%, discretionary +3.1%, health care +2.8%, financials +2.3%. But Russell 2000 fell -0.9% and the S&P Mid Cap 400 was flat, so small/mid caps didn't participate, and the strongest gains came from defensive sectors. The author is explicit this could be a defensive/safety rotation rather than healthy risk-on breadth expansion, but calls the market holding up while semis stumbled a genuinely encouraging data point, not a breadth 'victory.'"
+  - condition: "Semiconductors (SMH / PHLX Semi Index): stabilize vs. deepen"
+    read: "PHLX Semiconductor Index fell -4.3% last week as AI-capex-justification doubts resurfaced. SMH's ~$600 support and its rising 21-day EMA are the line in the sand: holding it keeps a double-bottom reversal (~$697 target) intact; sustained trade below it raises the risk of a double-top reversal instead. ASML (Wed 10/14) and TSM (Thu 10/15) earnings are the next test of whether the group's weakness was a pause or something more significant."
+  - condition: "Financials (XLF): dead-cat bounce vs. handle on a cup formation"
+    read: "XLF built a double-top, bull-trap high in Aug/Sep with a downside target near $52, and the subsequent reversal is still technically live. But last week's recovery raises the possibility XLF is building a 'handle' on an earlier cup formation instead of just bouncing. Heavy bank earnings this week (JPM, GS, WFC, C, BAC, BLK, MS, plus regionals) are the test: reclaiming resistance with improving relative strength supports the rotation thesis; a failed rebound reopens the $52 downside target."
+  - condition: "Macro: 10-year yield and this week's CPI (Wed)/PPI (Thu)"
+    read: "The 10-year touched 5.36% intraday Wednesday — a new high for the year — before retreating to 5.24% by the week's close. CPI (10/14) and PPI (10/15) are this week's next tests: a favorable surprise with falling yields could broaden participation further (helping rate-sensitive areas); an unfavorable one pushing yields to new highs would pressure expensive growth and economically sensitive names. The author stresses the market's *reaction* to the print matters more than the headline number itself."
+  - condition: "Earnings season kickoff: financials, healthcare, and semis (ASML, TSM)"
+    read: "Financials dominate the early calendar (JPM, GS, WFC, C, BAC, BLK, MS, regional banks), plus UNH and JNJ. ASML (Wed) and TSM (Thu) are the key semis prints given last week's -4.3% PHLX decline. The author frames this as the market's chance to react to actual results instead of speculation, after months of concentration/breadth debate."
+
+watchlist:
+  - ticker: SPY
+    thesis: "Key index. Climbed back to the August high (~7,816), briefly broke above it Tuesday, then failed (island-gap bull trap) and also failed on the downside (bear-trap reversal) into the weekend. Range breakout targets 8,003/8,035/8,057 above; first support 7,507, structural support 7,237 below."
+    status: "KEY — range test (7,507-7,816)"
+  - ticker: SMH
+    thesis: "Semiconductors: PHLX Semi Index -4.3% last week on resurfaced AI-capex doubts. ~$600 support and the rising 21-day EMA are the line; double-bottom target ~$697 if held, double-top risk if lost. ASML (Wed) and TSM (Thu) earnings are the next test."
+    status: "WATCH — defend $600 support"
+  - ticker: XLF
+    thesis: "Financials: double-top bull-trap from Aug/Sep highs, downside target ~$52, but last week's bounce may be building a handle on an earlier cup formation. Heavy bank earnings this week (JPM, GS, WFC, C, BAC, BLK, MS, regionals) are the test."
+    status: "WATCH — handle vs. dead-cat bounce"
+  - ticker: RSP
+    thesis: "Equal-weight S&P: +1.6% last week, ending 7 straight losing weeks (~-7% decline). 9 of 11 sectors higher, led by defensives (staples, utilities, energy). Whether this is healthy rotation or a flight to safety is the open question."
+    status: "WATCH — breadth improvement, defensive-led"
+  - ticker: IWM
+    thesis: "Russell 2000 fell -0.9% last week and S&P Mid Cap 400 was flat; small/mid caps did not participate in the RSP/defensive-sector improvement."
+    status: "WATCH — still not participating"
+  - ticker: VTI
+    thesis: "Mentioned again this week as a broader (though still cap-weighted) alternative to concentrated mega-cap tech exposure for members wanting to reduce dependence on a handful of names. No independent chart thesis given this issue."
+    status: "WATCH — diversification alternative"
+  - ticker: EQAL
+    thesis: "New this week: Invesco Russell 1000 Equal Weight ETF, offered as an alternative to VTI for members wanting exposure distributed more evenly across 1,000+ holdings rather than cap-weighted."
+    status: "NEW — diversification alternative"
+  - ticker: TQQQ
+    thesis: "Author's anchor position (2x Nasdaq 100), long-biased. Did not make a new high last week, unlike FNGS/LITE/AMD — leveraged index ETFs are 'less forgiving' in this choppy, trap-prone environment, and daily compounding can work against holders even when the directional view is right."
+    status: "AUTHOR LONG — anchor, lagging"
+  - ticker: UPRO
+    thesis: "Author's anchor position (2x S&P 500), long-biased; same note as TQQQ — did not make a new high last week. VOO/QQQM offered this issue as simpler, non-leveraged alternatives for the same exposure."
+    status: "AUTHOR LONG — anchor, lagging"
+  - ticker: FNGS
+    thesis: "Smaller author position; reached a new high last week despite the semiconductor-led pullback."
+    status: "AUTHOR LONG — new high"
+  - ticker: LITE
+    thesis: "Smaller author position; reached a new high last week despite the semiconductor-led pullback."
+    status: "AUTHOR LONG — new high"
+  - ticker: AMD
+    thesis: "Smaller author position; reached a new high last week despite the semiconductor-led pullback."
+    status: "AUTHOR LONG — new high"
+
+validation:
+  as_of: "2026-10-16"
+  concluded_scenario: "Bearish tilt deepening over two sessions, with Tuesday's open question now resolved. The hot September CPI (3.7% YoY vs 3.6% expected, up from 3.4% in August; core 2.6% YoY vs 2.5% expected) is confirmed as the driver of 10/14's selloff (S&P -1.11% to 7,718.94, Nasdaq -2.04%, AMD -5.15%) - rate-hike fears, not a data gap. TSM then beat big on 10/15 (revenue +41.2% YoY to a record, FY Q4 guidance raised to $52.3-54.3B vs ~$45B consensus), but the relief was brief: today SPY fell another -1.11% to $763.25 (S&P-equivalent roughly 7,655, now only ~2% above the 7,507 breakdown level versus ~4% on 10/13), QQQ -2.50%, and semis extended their break well past $600 - SMH $539.79 (-3.41%), SOXX $493.39 (-4.14%), both now roughly 10%+ under the newsletter's support despite TSM's strong beat. Hedge/vol products spiked even harder than Tuesday (UVIX +15.36%, UVXY +12.39%, SQQQ +7.64%) - this is a second consecutive day of strong risk-off, not a one-day CPI-nerves reaction."
+  concluded_note: >-
+    Re-check within the w42 cycle (newsletter unchanged, "What the Market
+    Didn't Do Last Week", 10/11), covering two trading days since the last
+    check (10/15 not independently checked). Sources: the jtrade scan at
+    10/16 22:03 (SPY 763.25, QQQ 709.80, RSP 214.09, IWM 270.44, XLF 55.52,
+    SOXX 493.39, SMH 539.79, IHAK 66.70, GGME 64.25, IBIT 46.15, AAPL 343.46,
+    TQQQ 68.21) plus external reports: the September CPI released 10/14
+    (headline 3.7% YoY, core 2.6% YoY, both above consensus) drove that
+    day's selloff (S&P -1.11% to -1.31% to 7,718.94, Nasdaq -2.04%, AMD
+    -5.15%, Intel -4%, Micron -3.6%); TSM's Q3 2026 results, reported 10/15
+    (revenue $46.72B/+41.2% YoY, net income +68.7% YoY, gross margin 66.4%,
+    FY Q4 guidance raised to $52.3-54.3B) - a clear beat. September PPI (due
+    10/15, forecast ~5.3% YoY vs August's 5.4%) could not be confirmed from
+    available sources - still an open data gap, as is today's VIX/10-year
+    close.
+
+    Position review: FDN, TSLA, PLTR and SPCX are no longer in the IBKR
+    positions list and appear to have been closed since the 10/14 check -
+    no other position changed. Cash rose to $5,946.63 (+$114.28 vs
+    $5,832.35 on 10/14) while net liquidation fell slightly to $6,523.34
+    (-$16.09 vs $6,539.43), consistent with four positions closing (freeing
+    cash) while the remaining holdings lost significant value in the
+    two-day tech/semis selloff. Exact fill prices for the four closures are
+    unconfirmed (no trade-history source available, same caveat as prior
+    closures). Holdings are now 7 positions (was 11).
+
+    Priced today via jtrade, in the money: AAPL (+2.27%). Out of the money:
+    GGME (-2.13%), IHAK (-3.52%), IBIT (-2.97%), TQQQ (-20.07% vs. avg cost
+    $85.335 - the portfolio's worst mark by far, nearly double Tuesday's
+    -13.15%, reflecting the QQQ/semis selloff compounding through a 3x
+    leveraged ETF). FNGS and UPRO remain outside jtrade's scan universe with
+    no live price source - the unpriced-position gap is now 2 of 7
+    (improved from 4 of 11 only because FDN/TSLA/PLTR/SPCX closed, not
+    because coverage improved) - the add-to-universe recommendation stands,
+    now covering fewer names. Today's scan: 205 symbols, 0 buy / 0 sell
+    signals - the fewest signals of any recheck this cycle despite the
+    broad decline, since nothing crossed a stage 3→4 threshold today - 0
+    actionable proposals.
+  premises:
+    - label: "S&P 500 range: breakout (7,816) vs. breakdown (7,507), upside 8,003-8,057, deeper support 7,237"
+      lean: bearish
+      detail: "SPY -1.11% to $763.25 (S&P-equivalent roughly 7,655), a second straight sharp down day. The index has moved from within ~0.3% of the 7,816 breakout (10/13) to roughly 2% above the 7,507 breakdown level over three sessions - still inside the range, but drifting toward its lower boundary, not its upper one."
+    - label: "Semiconductors (SMH $600 support / PHLX Semi Index)"
+      lean: bearish
+      detail: "SMH -3.41% to $539.79 and SOXX -4.14% to $493.39, both now roughly 10%+ below the newsletter's $600 support - a clear breakdown, not a brush. This came despite TSM's strong Q3 beat and raised guidance (reported 10/15), reinforcing that the sector's weakness is sentiment/rate-driven rather than fundamentals-driven."
+    - label: "Financials (XLF): handle vs. dead-cat bounce"
+      lean: bullish
+      detail: "XLF +0.45% to $55.52, diverging positively from the broad selloff (SPY -1.11%) - the clearest evidence yet for the 'handle on a cup formation' reading over the dead-cat-bounce one, though it's one day against a falling tape."
+    - label: "Breadth: RSP/IWM vs. SPY"
+      lean: bearish
+      detail: "IWM -1.69% underperformed SPY -1.11% again today, extending the bearish breadth reading from 10/14. RSP -0.42% also lagged. Small caps have not participated in any session since the hot CPI print."
+    - label: "Macro: 10-year yield, VIX, and CPI/PPI"
+      lean: bearish
+      detail: "The hot September CPI (3.7% YoY, core 2.6%) is now confirmed as the driver of 10/14's selloff - rate-hike fears, not a data gap. September PPI (due 10/15) still could not be confirmed from available sources. Hedge/vol products spiked harder today than Tuesday (UVIX +15.36%, UVXY +12.39%, VIXY +8.11%, SQQQ +7.64%, TZA +5.06%, FNGD +9.59%) - resolving Tuesday's open question of whether the risk-off move would persist: it has, for a second straight session."
+    - label: "Earnings season: semis, financials"
+      lean: neutral
+      detail: "TSM beat big on 10/15 (record revenue +41.2% YoY, FY Q4 guidance raised to $52.3-54.3B) but SMH/SOXX fell further the next day anyway - a clear beat-the-earnings-lose-the-tape divergence. Remaining bank earnings (C, BAC, BLK, MS) plus UNH, JNJ are still ahead."
+  next_catalysts:
+    - "Whether the S&P tests the 7,507 breakdown level directly - two sessions of selling have closed roughly half the gap toward it."
+    - "Confirm September PPI (due 10/15) once a source is available - still unconfirmed."
+    - "Remaining bank earnings this week (C, BAC, BLK, MS, plus UNH, JNJ) - XLF's +0.45% today is the first positive divergence for the 'handle' thesis."
+    - "TQQQ position is now -20.07%, nearly double Tuesday's drawdown and by far the portfolio's worst mark - the newsletter's own 'less forgiving' warning on leveraged ETFs is playing out in real time."
+    - "Confirm the FDN/TSLA/PLTR/SPCX closure fill prices when a trade-history source becomes available - currently inferred only from the cash delta (+$114.28 over two sessions)."
+    - "Add FNGS and UPRO to jtrade's scan universe - the unpriced gap is now 2 of 7 holdings, the smallest it's been, but still open."
+    - "Whether semis find a floor given TSM's beat, or whether sentiment/rate pressure keeps overriding fundamentals - no bounce yet after two down days."

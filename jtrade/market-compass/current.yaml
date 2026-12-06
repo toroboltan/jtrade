@@ -1,151 +1,361 @@
 source:
-  title: "The Correction From Below"
+  title: "What To Watch After The Thanksgiving Whipsaw"
   author: "C.E. Kirk — Kirk's Opportunities"
-  published: "2026-09-26"
-  url: "https://kirksopportunities.com/p/the-correction-from-below"
-  week_label: "w40"
+  published: "2026-11-29"
+  url: "https://kirksopportunities.com/p/what-to-watch-after-the-thanksgiving"
+  week_label: "w49"
+
+# w49 (file: w49_marketCompass_part_a.pdf, 29 pages). One of the largest,
+# broadest whipsaws on record: after a seven-day SPX losing streak and a
+# brief break below 7,000, Wednesday's reversal plus Friday's follow-
+# through produced a holiday-week rebound. Friday 11/27 closes: SPX
+# +5.6% on the week to 7,297 (-7.0% from the Oct 6 intraday high, now a
+# "pullback" not a correction); Nasdaq 100 +6.8% to 26,726 (-14.8%,
+# still in correction); Nasdaq Comp +6.7% to 24,129 (-13.0%, correction);
+# Russell 2000 +6.5% to 2,750 (-10.4%, correction); Dow +5.5% to 50,774
+# (-7.3%, pullback). Breadth improved sharply: RSP (equal-weight) +5.27%,
+# just 2.2% below its Nov 4 closing high; >95% of S&P 500 stocks
+# advanced on the week — participation reached well beyond mega-cap
+# tech.
+#
+# Price action: the broken April-2025 uptrend line and the 200-day MA
+# both sit near 7,350-7,354; Kirk calls 7,350-7,365 (adding the 50%
+# retracement of the Oct-high-to-Nov-low selloff) the first resistance
+# area to clear and defend. 3Fourteen Research: 76% of corrections that
+# recover at least half their losses go on to make a new high before the
+# decline reaches 15% from the original peak, vs 42% for all corrections.
+# Beyond 7,350-7,365: the Nov 19 swing high near 7,415, then an AVWAP
+# cluster near 7,600. Wednesday's reversal + Friday's follow-through
+# created a potential double-bottom bear-trap reversal targeting
+# 7,620-7,708.
+#
+# Breadth thrusts on watch: Zweig Breadth Thrust (10-day EMA of NYSE
+# advance ratio rising from <40% to >61.5% within 10 sessions) remains
+# un-triggered, on watch through Dec 7 — last fired 4/24/2025 after the
+# tariff selloff (13 signals since 1965, SPX higher a year later every
+# time, median +27%, small sample). Triple-70 Breadth Thrust (3
+# consecutive sessions ≥70% NYSE advancing) cleared Wed and Fri; a
+# qualifying Monday 11/30 close would complete it (Rob Hanna 2024: SPX
+# higher 80 sessions later in 28/31 backtests, avg +6.8%, some winners
+# still had double-digit interim drawdowns).
+#
+# Downside: 6,910 (SPX's Nov 20 close, distinct from the lower intraday
+# print) is the level Kirk says a retest "would matter" and a close below
+# "would tell us more." Neil Sethi's study of 13 comparable weekly
+# rebounds since 1950: closing below the prior down-week's close within
+# 3 months happened in 4/13 cases — all four in bear markets (1970, 1974,
+# twice in 2008). Forward returns from the rebound week's close (Friday
+# 11/27 here): next week positive only 5/13 (median -1.2%), 1 month
+# higher 9/13 (median +4.5%), 1 year higher 11/13 (median +22.4%). If
+# Nov's swing lows give way, the confirmed bearish head-and-shoulders
+# target (6,856-6,782) is back in focus, with the 7,345-7,354
+# neckline/200-day area as throwback resistance. Below that: 6,646
+# (~15% off the Oct record close — Sethi's 1954-present correction study
+# found all 15 prior ≥15%-decline episodes went on to ≥18.9%, 11 becoming
+# bear markets), then the unfilled April gap (6,616) and the March 30 low
+# (6,316).
+#
+# Tech/leadership test: MAGS (Mag-7 ETF) is retesting its broken 200-day
+# MA from below — key test of whether the rebound repairs November's
+# damage. QQQ +~7% on the week, testing its rising 100-week MA; NVDA
+# rebounded near its rising 200-week MA, +~20% on the week to $150.49.
+# Catalyst: Nvidia's board reinstated Jensen Huang as President/CEO/
+# director 11/23 (11 days after his departure); shares +31% Monday
+# (~+$1T market value), surrendered part of that gain but still closed
+# the week +~20%. Huang faces a closed-door House interview Tuesday and
+# public Senate Banking testimony Thursday. Other catalysts, Kirk's own
+# ranking: (2) hot data — Oct PCE headline 3.8% YoY / core 3.3%, Q3 GDP
+# 2nd estimate +4.3% annualized, 10Y yield ~4.94% Friday; (3) new tariff
+# proposals covering 14 economies incl. China (up to 20%), Japan/
+# S.Korea (up to 15%); (4) Anthropic dipped below its $83 IPO price,
+# rebounded 11% Friday to $91.88, while CoreWeave 2031 bonds yield
+# ~18%; (5) credit not yet confirming the rally — JNK below its 200-day
+# MA, CCC-rated spread widest since 2020, BKLN holding up better than
+# early 2022; (6) consumer/corporate support — Nov consumer confidence
+# 103.3, Black Friday online spend $13.1B (Adobe, +11% YoY), CrowdStrike
+# -Zscaler ($43.9B) + Sanofi-Insmed ($41B) = $84.9B in announced deals;
+# Brent $95.44 (+3% wk), WTI $83.08. VIX closed Friday at 23.81 — still
+# unsettled despite the bounce.
+#
+# Week ahead: Mon 11/30 month-end + Triple-70 completion test; Fed
+# blackout ahead of the Dec 8-9 FOMC; Fri 12/4 Nov jobs report (consensus
+# ~87.5k vs Oct's 165k, unemployment 4.1%), preceded by Tue ISM mfg/
+# JOLTS, Wed ADP (~77.5k consensus), Thu jobless claims + ISM services.
+# Microchip plans to spin off Data Center Solutions into "PMC Solutions"
+# (IPO targeted 12-18mo out); earnings from Rubrik (Mon), Marvell/Credo/
+# Okta/NetApp (Tue), Snowflake/Salesforce (Wed, SFDC consensus ~$11.47B
+# rev / $3.44 EPS), Kroger/Dollar General/Ulta (Thu). NVDA GTC runs
+# 11/30-12/3, AWS re:Invent 11/30-12/4. Section 232 polysilicon tariff
+# implementation Friday. OPEC+ left 2027 production decisions
+# unresolved (targets flat through Q1, further talks through March).
+# Cyber Monday: Mastercard SpendingPulse put Black Friday retail (ex
+# gas/auto) +5.8% (online +13.4%); Adobe projects (forecast, not actual)
+# $15.1B Cyber Monday online spend. Crypto flagged as a risk-appetite
+# tell, not a forecast: Bitcoin slipped toward $59,300 over the weekend;
+# the Trump-linked WLFI token lost >50% in 24h into Sunday, toward
+# $0.016.
+#
+# Kirk's own position (reference only — not a recommendation, not held
+# in this portfolio): long via SPYU (4x S&P 500 ETN) at ~25% of capital
+# (~100% effective daily long exposure). SPYU hit his trailing stop
+# intraday during last week's volatility; he discretionarily waited until
+# the final hour, the gap filled, and he held the position intact. Plan:
+# cut the position in half on a confirmed break below the recent lows,
+# exit the rest if weakness points toward filling the April gap and
+# retesting the March 30 low. Kirk's own framing: "I remain skeptical,
+# and I am long" — a holiday bounce is not an all-clear signal, and he is
+# explicit that this recovery need not resemble spring 2025's.
 
 map:
-  breakdown_target: 7511
-  range_low: 7609
-  range_high: 7800
-  breakout_target: 7800
-  measured_move_target: "8003 / 8035 (8000-8035 target zone)"
-  deeper_downside_target: "7400-7424"
+  range_high: "7,415 (Nov 19 swing high), then an AVWAP cluster near 7,600 — the hurdles beyond the first 7,350-7,365 resistance area."
+  range_low: "6,910 — the S&P's November 20 closing reference. Kirk: 'a retest would matter, a close below it would tell us more' — a closing break, not the already-touched intraday low."
+  breakdown_target: "6,856-6,782 — the confirmed bearish head-and-shoulders target, back in focus if November's swing lows give way; the ~7,345-7,354 neckline/200-day area would then act as throwback resistance."
+  breakout_target: "7,620-7,708 — Wednesday's reversal plus Friday's follow-through produced a potential double-bottom bear-trap reversal targeting this zone, still pending confirmation."
+  measured_move_target: "Same as breakout_target: 7,620-7,708 (double-bottom measured move). The bearish H&S measured move (6,856-6,782, = breakdown_target) is the alternate target if the recovery instead fails."
+  deeper_downside_target: "6,646 (~15% off the October record close) if 6,910 breaks and holds; beyond that the unfilled April gap (6,616) and the March 30 low (6,316). Sethi's 1954-present study: all 15 prior ≥15%-decline episodes went on to ≥18.9% declines, 11 becoming bear markets."
+  qqq_warning_level: "MAGS (Magnificent 7 ETF) is retesting its broken 200-day MA from below — the key leadership-repair test. QQQ (+~7% on the week) is testing its rising 100-week MA; NVDA rebounded near its rising 200-week MA, +~20% on the week to $150.49, on Huang's reinstatement as President/CEO/director."
 
 scenarios:
   - name: Bull
     probability: 35
     summary: >-
-      The S&P 500 breaks decisively above 7800, completing the potential inverse
-      head-and-shoulders reversal (last week's low formed a higher right shoulder),
-      while semiconductors and mega-cap growth remain firm and repair spreads into
-      previously damaged stocks and groups (biotech, airlines, homebuilders and
-      names like MCD/TXN/CRDO/ALAB/AMGN/MRNA/COST/DAL). That would put the
-      8000-8035 target zone — the existing 8003 measured-move objective plus the
-      new 8035 stretch target — into play.
+      The double-bottom bear-trap reversal confirms: SPX clears and
+      holds 7,350-7,365, then 7,415, then the AVWAP cluster near 7,600,
+      opening the 7,620-7,708 target zone. The Triple-70 Breadth Thrust
+      completes (a qualifying Monday 11/30 close) and the Zweig Breadth
+      Thrust stays live through Dec 7; MAGS reclaims its 200-day MA and
+      QQQ/NVDA extend their bounces off the 100-/200-week MAs they just
+      tested. Probability is Claude's estimate — Kirk published a
+      proprietary probability-matrix image (not machine-readable from
+      the PDF) rather than a numeric scenario split in text.
   - name: Base
-    probability: 45
+    probability: 40
     summary: >-
-      The S&P 500 remains between roughly 7609 and 7800, large-cap growth
-      continues offsetting weakness elsewhere, and selective repair creates a
-      market where stock selection matters considerably more than the index.
-      Roughly 40% of stocks are already more than 20% below their own highs even
-      as the index sits just below a record — the newsletter's own framing of the
-      current backdrop.
+      Choppy, inconclusive follow-through matching Sethi's own small-
+      sample history (the week right after a ≥5%-gain rebound was
+      positive only 5 of 13 times, median -1.2%): price holds above the
+      6,910 closing reference without yet clearing 7,350-7,365
+      decisively, breadth thrusts stay ambiguous, and the Fed blackout
+      plus Friday's jobs report add volatility without resolving the
+      bull/bear debate Kirk himself frames as still open ("neither side
+      gets to declare victory before the market supplies the follow
+      through"). Claude's estimate, not Kirk's own numeric split.
   - name: Bear
-    probability: 20
+    probability: 25
     summary: >-
-      The S&P 500 loses 7609 (the June 2 high and the larger range-breakout
-      support), invalidating that structure while weakness spreads into
-      semiconductors and mega-cap leadership instead of staying confined to
-      small caps and rate-sensitive groups. That would shift attention toward
-      7511 and then roughly 7400-7424.
+      November's swing lows give way and SPX closes back below 6,910 —
+      the closing break Kirk says would "tell us more" — reactivating the
+      confirmed H&S target (6,856-6,782) with 7,345-7,354 as throwback
+      resistance. Historically (4 of Sethi's 13 comparable cases) such a
+      closing break preceded a slide into a full bear market; next levels
+      would be 6,646, the unfilled April gap (6,616), then the March 30
+      low (6,316). Kirk's own named bear catalysts: restrictive Fed
+      policy, tariff follow-through, the Iran situation, and AI-financing
+      stress (CoreWeave's ~18% bond yield). Claude's estimate, not
+      Kirk's own numeric split.
 
 decision_map:
-  - condition: "S&P 500 vs key levels (7800 prior-high/breakout area / 7700 first support / 7650 next support / 7609 June-high critical range-breakout support / 8003 existing measured-move target / 8035 new stretch target from a potential inverse head-and-shoulders reversal)"
-    read: "Friday closed near 7742, just beneath the prior highs and the breakout area for a new potential inverse head-and-shoulders reversal (last week's low formed a higher right shoulder). A strong, sustained move through 7800 would complete that setup and open the 8000-8035 target zone (8003 is the existing range-breakout objective, 8035 the new stretch target). Holding above 7650, and especially 7609 (the June 2 high), keeps the bullish structure intact; a sustained break below 7609 shifts attention to 7511, then roughly 7400-7424."
-  - condition: "Breadth beneath the index (% above 10-/50-/100-/200-day MAs, % of stocks >20% off highs, median drawdown)"
-    read: "Above 10-day MA: 32.8% (+3.8pp over five days); above 50-day: 28.2% (-3.1pp); above 100-day: 34.8% (-3.6pp); above 200-day: 41.2% (-2.0pp). The median S&P 500 constituent sits roughly 16% below its own 52-week peak, and about 40% of stocks are already more than 20% below their highs, even as the index itself sits just below a record high. Friday's advance/decline ratio was nearly 2-to-1 positive with 7 of 11 sectors higher, but the S&P still logged 31 new lows against only 3 new highs (Nasdaq: 175 new lows vs 54 new highs) — breadth improved but did not confirm."
-  - condition: "Repair vs. rollover in previously-damaged areas (biotech, airlines, homebuilders, and named repair candidates MCD/TXN/CRDO/ALAB/AMGN/MRNA/COST/DAL)"
-    read: "The week's most interesting development may be early improvement in groups that already absorbed substantial damage: biotech +2.55%, airlines +2.69%, homebuilders +2.00% — though airlines remain -12.76% for the quarter and homebuilders -14.92%. The newsletter frames this as the central question for the weeks ahead: do these areas keep repairing while current leaders (semiconductors, mega-cap growth) hold up, or does the repair fail and the hidden correction spread. Named names to watch for follow-through: MCD, TXN, CRDO, ALAB, AMGN, MRNA, COST, DAL."
-  - condition: "Leadership concentration (large-cap growth vs. everything else; Magnificent 7 rotation; semiconductor/memory strength)"
-    read: "Large Cap Growth is the only size/style segment positive across the week (+2.25%), month (+2.64%) and quarter (+4.18%); every segment below large caps is negative for the quarter (Small Cap Growth -8.92%). Within the Magnificent 7, leadership rotated rather than broadened: META +12.90% week / +33.44% quarter, MSFT +4.53% week / +38.38% quarter (strongest for the quarter), AAPL and NVDA also positive across week/month/quarter — but AMZN -1.59% week, GOOGL -0.97% week, TSLA -11.53% quarter / -17.26% YTD. Semiconductors remain the clearest source of strength (AMD gained near +10% Monday to a new all-time high, crossing $600 and a $1T market cap; Intel rallied; memory stocks saw strong demand), up +5.86% for the week even after -7.52% for the quarter."
-  - condition: "Rates vs. oil (10-year near/above 5%, Strait of Hormuz risk)"
-    read: "The 10-year began the week below 5% and finished near 5.2%, a level not seen in nearly two decades. Wednesday showed where the pain concentrates: as yields surged the S&P fell 0.8%, Nasdaq -1.1%, Russell 2000 -1.8%, hitting rate-sensitive groups hardest. WTI eased to ~$92 late in the week, but President Trump said Saturday he rejected Iran's latest proposal to reopen the Strait of Hormuz, reducing the diplomatic optimism that had pressured oil lower — the newsletter flagged oil as 'the first important price to watch' when trading resumes; a quick reversal of Friday's decline would put rate/inflation pressure back in the foreground."
-  - condition: "Credit and cross-asset confirmation (HYG, VIX, commodities, currencies/crypto, international, hedges/leveraged products)"
-    read: "Absolute borrowing costs are high (investment-grade yields approaching 6%, leveraged loans around 10%) but credit spreads remain relatively contained — expensive money rather than broad financial distress, for now. Across other assets, nothing currently confirms a broad risk-off shift: commodities show rotation/crosscurrents rather than a defensive rush, the dollar strengthened (+0.81% week) alongside crypto also rallying (Bitcoin +3.37%), international leadership is selective but not broadly weak, and traditional hedges/doomsday trades (VIX products, bearish Nasdaq/S&P/FANG bets) show no sustained relative strength. The one exception: TZA (leveraged Russell 2000 bear fund) is up +11.67% for the month and +19.89% for the quarter — confirming real small-cap stress even as the broader fear trade stays quiet."
-  - condition: "Flow/positioning backdrop and quarter-end (Sept 30) mechanics"
-    read: "U.S. equity funds attracted $37.6B during the week (first inflow in five weeks, largest since June), but nearly all of it went to already-strong areas: large-cap funds +$36.62B, technology +$4.89B, while small-cap funds lost another $1.02B — investors are not yet broadly buying the weakness. Wednesday (Sept 30) is quarter-end, which can add mechanical institutional rebalancing flows; Micron reports after the close that day, an important test of AI/memory demand ahead of next earnings season."
+  - condition: "7,297 — last Friday's (11/27) close, +5.6% on the week"
+    read: "One of the broadest whipsaws on record: a 7-day losing streak and a brief break below 7,000 reversed into a holiday-week rally. Nasdaq 100 +6.8%, Nasdaq Comp +6.7%, Russell 2000 +6.5%, Dow +5.5%. SPX/Dow now 'pullbacks' (-7.0%/-7.3% off highs); Nasdaq/Russell remain in 'correction' (-14.8%/-10.4%). >95% of S&P 500 stocks advanced; RSP (equal-weight) +5.27%, just 2.2% off its Nov 4 high."
+  - condition: "7,350-7,365 — broken April-2025 uptrend line / 200-day MA / 50% retracement of the Oct-high-to-Nov-low selloff"
+    read: "First resistance area to clear and defend. 3Fourteen Research: 76% of corrections recovering ≥half their losses go on to a new high before a 15% decline, vs 42% for all corrections — a tailwind if this area is reclaimed and held on a pullback."
+  - condition: "7,415 (Nov 19 swing high), then AVWAP cluster near 7,600"
+    read: "Next hurdles beyond 7,350-7,365; sustained progress through both would add confirmation to the recovery case."
+  - condition: "7,620-7,708 — potential double-bottom bear-trap reversal target"
+    read: "Set up by Wednesday's reversal and Friday's follow-through; still needs confirmation, not yet reached."
+  - condition: "6,910 — SPX's November 20 closing reference"
+    read: "Kirk's own near-term tell: 'a retest would matter, a close below it would tell us more' (a closing break, distinct from the intraday low already touched). Sethi's 13-case study: a close back below the prior down-week's close within 3 months happened 4 times, all four in bear markets (1970, 1974, twice 2008)."
+  - condition: "6,856-6,782 — confirmed bearish head-and-shoulders target"
+    read: "Back in focus only if November's swing lows give way; the ~7,345-7,354 neckline/200-day area would then serve as throwback resistance."
+  - condition: "6,646 / unfilled April gap (6,616) / March 30 low (6,316)"
+    read: "Sequential downside levels if 6,910 breaks and holds. Sethi's 1954-present correction study: all 15 prior episodes reaching a ≥15% closing decline (6,646 here) went on to ≥18.9% declines, 11 becoming bear markets — a warning about what has followed a deeper breakdown, not a prediction it recurs."
+  - condition: "Zweig Breadth Thrust (10-day EMA NYSE advance ratio: <40% -> >61.5% within 10 sessions)"
+    read: "Not yet triggered; on watch through December 7. Last fired 4/24/2025 after the tariff selloff — 13 signals since 1965, SPX higher a year later every time (median +27%), small sample."
+  - condition: "Triple-70 Breadth Thrust (3 consecutive sessions ≥70% NYSE advancing)"
+    read: "Cleared Wednesday and Friday (shortened session counts, Thursday's holiday doesn't); a qualifying Monday 11/30 close completes it. Rob Hanna 2024: SPX higher 80 sessions later in 28/31 backtests, avg +6.8%, though some winners still had double-digit interim drawdowns."
+  - condition: "MAGS retesting its broken 200-day MA from below"
+    read: "Key test of whether the rebound repairs November's damage to mega-cap-tech leadership; a rejection would leave the market relying more on other groups."
+  - condition: "QQQ testing its rising 100-week MA; NVDA near its rising 200-week MA"
+    read: "QQQ +~7% on the week; NVDA +~20% to $150.49 on Jensen Huang's 11/23 reinstatement as President/CEO/director (shares +31% Monday, ~+$1T market value, then gave back part of the gain). Huang faces a closed-door House interview Tuesday and public Senate Banking testimony Thursday."
+  - condition: "Credit vs. the equity rally (JNK, BKLN, CCC-spread)"
+    read: "JNK remains below its 200-day MA; the CCC-rated spread is the widest since 2020 — credit has not yet confirmed the stock rally, even as BKLN (senior loans) holds up better than in early 2022."
+  - condition: "December data calendar: ISM mfg/JOLTS (Tue), ADP ~77.5k (Wed), jobless claims + ISM services (Thu), nonfarm payrolls ~87.5k / unemployment 4.1% (Fri 12/4)"
+    read: "Fed is in its blackout period ahead of the Dec 8-9 FOMC, putting more weight on the data itself. A resilient labor market + persistent inflation would reinforce restrictive policy; weaker data could ease rate pressure but raise earnings questions."
+  - condition: "VIX 23.81 (Friday close)"
+    read: "Still elevated/unsettled despite the rebound — Kirk's own reminder not to mistake a holiday bounce for an all-clear."
 
 watchlist:
   - ticker: SPY
-    thesis: "Price roadmap: hold 7609 (June 2 high, critical range-breakout support) -> clear 7650/7700 -> clear 7800 (prior highs, breakout/reversal area) -> 8000-8035 target zone (8003 existing + 8035 new stretch target). Invalidation: a sustained break below 7609 shifts attention to 7511, then 7400-7424."
-    status: "WATCH — key levels"
+    thesis: "S&P 500 proxy. Key levels: 7,350-7,365 (broken uptrend/200-day/50% retracement, first resistance), 7,415 then ~7,600 (next hurdles), 7,620-7,708 (double-bottom bear-trap target). Downside: 6,910 closing reference, then 6,856-6,782 (H&S), 6,646/6,616/6,316 below that."
+    status: "KEY — +5.6% last week off a 7-day losing streak; double-bottom bear-trap reversal in progress, not yet confirmed"
   - ticker: QQQ
-    thesis: "Nasdaq 100 remains the strongest major index, S&P 500 close behind, while equal-weight and small caps continue to lag — the clearest read on how concentrated leadership currently is."
-    status: "WATCH — leadership gauge"
-  - ticker: RSP
-    thesis: "S&P Equal Weight — the newsletter's own preferred breadth confirmation. Wants better equal-weight performance alongside current leaders holding up, not just another strong cap-weighted index close."
-    status: "WATCH — breadth confirmation"
-  - ticker: IWM
-    thesis: "Russell 2000 fell for the week (-0.75%) and quarter (-6.15%) despite the S&P's gain — smaller companies remain far more exposed to higher borrowing costs (~30% have variable-rate debt vs ~6% for large caps). TZA (leveraged Russell 2000 bear fund, +11.67% month / +19.89% quarter) is the one hedge actually confirming stress."
-    status: "WATCH — stress tell"
+    thesis: "Nasdaq-100 proxy, still in technical 'correction' (-14.8% off Oct 6 high) despite +~7% last week. Testing its rising 100-week MA; relative performance vs SPY/XLV/XLP is this week's tell for whether tech regains leadership."
+    status: "KEY — correction-territory bounce, testing a key weekly MA"
   - ticker: MAGS
-    thesis: "Magnificent 7 — leadership is rotating rather than disappearing: META and MSFT strong across week/month/quarter, AAPL/NVDA positive, but AMZN/GOOGL/TSLA lagging or negative. Key mega-cap-leadership tell."
-    status: "WATCH — key tell"
-  - ticker: SMH
-    thesis: "Semiconductors remain the clearest source of strength — AMD gained near +10% Monday to a new all-time high, crossing $600 and a $1T market cap; Intel rallied; memory demand stayed strong. Best outcome: this holds while participation improves elsewhere."
-    status: "OPPORTUNITY — momentum leader"
-  - ticker: MU
-    thesis: "Reports earnings after the close Wednesday Sept 30, entering with elevated expectations after renewed memory/AI-related strength. Chart shows a bullish reversal setup attempting to reclaim and extend beyond the prior high. Watching HBM demand/pricing, 2027 commitments, capacity, margins and conventional DRAM — and, just as importantly, how the stock trades after the news."
-    status: "CATALYST — earnings 9/30"
-  - ticker: HYG
-    thesis: "Absolute borrowing costs are high (IG yields near 6%, leveraged loans ~10%) but credit spreads remain relatively contained so far — expensive money rather than broad financial distress. Materially widening spreads would be the more serious warning sign."
-    status: "WATCH — credit tell"
-  - ticker: USO
-    thesis: "WTI eased to ~$92 late last week, but Trump's Saturday rejection of Iran's latest Hormuz-reopening proposal reduces the diplomatic optimism that had pressured oil lower. The newsletter calls oil the first important price to watch when trading resumes — a quick reversal of Friday's decline would put rate/inflation pressure back in the foreground."
-    status: "WATCH — macro catalyst"
-  - ticker: "MCD, TXN, CRDO, ALAB, AMGN, MRNA, COST, DAL"
-    thesis: "Named individual-stock candidates for repair in previously-damaged areas (alongside biotech/airlines/homebuilders more broadly). Worth watching for additional evidence that buyers are beginning to return, not just index-level strength."
-    status: "WATCH — repair basket"
+    thesis: "Magnificent 7 ETF, retesting its broken 200-day MA from below. A reclaim-and-defend would be the clearest confirmation that mega-cap leadership is repairing; a rejection turns the former-support test into a new selling opportunity."
+    status: "KEY — leadership-repair test"
+  - ticker: NVDA
+    thesis: "Jensen Huang reinstated as President/CEO/director 11/23 (11 days after departure); shares +31% Monday (~+$1T value), finished the week +~20% at $150.49, rebounding near its rising 200-week MA. Closed-door House interview Tuesday, public Senate Banking testimony Thursday — governance/regulation overhang still unresolved even as the stock moves."
+    status: "KEY — reinstatement rally meets Congressional testimony this week"
+  - ticker: RSP
+    thesis: "S&P Equal Weight — breadth-confirmation gauge. +5.27% last week, just 2.2% below its Nov 4 closing high; >95% of S&P 500 stocks advanced. Watch whether it can break out to a new high next week or stalls just below it."
+    status: "WATCH — breadth-confirmation tell"
+  - ticker: "JNK, BKLN"
+    thesis: "Credit has not yet confirmed the equity rally: JNK (high-yield) remains below its 200-day MA, CCC-rated spreads are the widest since 2020; BKLN (senior loans) is holding up better than in early 2022. A sustained tech recovery alongside narrowing spreads would add credibility to the rally."
+    status: "WATCH — credit confirmation"
+  - ticker: "MRVL, CRDO, OKTA, NTAP, SNOW, CRM"
+    thesis: "Tuesday (Marvell, Credo, Okta, NetApp) and Wednesday (Snowflake, Salesforce — consensus ~$11.47B rev/$3.44 EPS for CRM) earnings test enterprise tech/AI-infrastructure demand during NVDA's GTC (11/30-12/3) and AWS re:Invent (11/30-12/4)."
+    status: "WATCH — enterprise-tech/AI-demand catalyst, Tue-Wed"
+  - ticker: "Anthropic (ANT)"
+    thesis: "Briefly traded below its $83 IPO price, rebounded 11% Friday to $91.88. CoreWeave's 2031 bonds yielding ~18% keep the AI-financing side of the trade less reassuring than the equity side."
+    status: "WATCH — AI-financing stress tell, IPO-price retest"
+  - ticker: "BTC, WLFI"
+    thesis: "Risk-appetite tell, not a price forecast: Bitcoin slipped toward $59,300 over the weekend ($62,000 is the reference level); the Trump-linked WLFI token lost >50% in 24h into Sunday toward $0.016."
+    status: "WATCH — speculative-risk-appetite gauge"
 
 validation:
-  as_of: "2026-09-28"
-  concluded_scenario: "Base (Yellow Light) — the week opened with the exact stress test the newsletter flagged (Strait of Hormuz risk reigniting, yields pushing to fresh multi-year highs) already showing up; the S&P held inside the 7609-7800 range but slid toward its lower half rather than testing the 7800 breakout."
+  as_of: "2026-12-04"
+  concluded_scenario: >-
+    Base, now the clearest fit — SPY's bar-close 728.08 (-1.50%) and the
+    externally-confirmed SPX close of 7,297.07 (-1.47%, AP wire via
+    multiple outlets) have round-tripped back below the 7,350-7,365
+    first-resistance area reclaimed just one session ago (12/3's SPY-
+    implied ~7,392), without threatening the 6,910 closing-support
+    reference on the downside. This is close to the Base case's own
+    wording in the w49 letter — "choppy, inconclusive follow-through" —
+    failing to clear resistance decisively, not challenging support
+    either. SPY/QQQ/DIA/IWM all remain Stage 3 (Distribution); NVDA fell
+    hard to Stage 4 at $138.81 (-7.81%), its lowest close logged across
+    this compass's entire check history, erasing the post-reinstatement
+    bounce the w49 letter documented and then some. Driver: reports that
+    OpenAI missed internal revenue/user targets (annualized revenue
+    ~$50B vs. ~$68B widely cited last month) reignited AI-capex fears
+    across NVDA/AMD/Oracle/CoreWeave — a concrete new instance of the
+    SemiAnalysis capex-cut thread already flagged at the w47/w48 checks,
+    not a new story.
   concluded_note: >-
-    IB Gateway was unreachable today — both check_connection and
-    check_subscriptions returned a TimeoutError against 127.0.0.1:4001 — so this
-    validation pass relies on external reporting rather than our own account/
-    scan data; no run_scan or dashboard republish has been done yet for w40, and
-    account/positions could not be confirmed. Real market data: the S&P 500 fell
-    0.77% to close at 7,683.69, comfortably inside the newsletter's 7609-7800
-    base-case range but a rough start to the week rather than a push toward the
-    7800 breakout area. The 10-year Treasury yield climbed to roughly 5.21-5.25%,
-    the highest level since 2007, as traders refocused on hawkish Fed commentary
-    plus a lack of progress in US-Iran talks. Oil was the day's dominant story:
-    WTI spiked as high as ~$96.54 intraday before settling near $92.60 (+0.2%),
-    after President Trump said Saturday he rejected Iran's latest proposal to
-    reopen the Strait of Hormuz — though Saudi Arabia reportedly restored ~3.5
-    million barrels/day via an alternate pipeline, which likely capped the
-    spike. VIX stayed low at 14.87, still no confirmation of a broad risk-off
-    move despite the equity/bond/oil volatility. SMH pulled back to ~$594.80
-    (-1.9% from Friday's $606.56 close) but remains well clear of the 573 level
-    that mattered in prior weeks. HYG closed at $77.54, essentially flat-to-
-    slightly-softer versus Friday, with high-yield spreads still contained
-    (~2.80% OAS as of the most recent read) — no sign yet of the credit crack
-    that would turn this more serious. Net: today looks like the newsletter's
-    own flagged risk (rates + Hormuz) showing up on schedule, but contained
-    within the stated Base-case range rather than breaking it — Base stays the
-    most probable scenario, with the Bear case's 7609 level now somewhat closer
-    than it was Friday.
+    IB Gateway connected (account U1169748, net liquidation $6,488.93,
+    cash $6,387.53). **Market-data subscriptions briefly showed no live
+    or delayed data at the start of this session** (`check_subscriptions`
+    returned a null SPY price) — the same outage pattern seen 2026-08-25;
+    it self-recovered by the time the scan ran (`run_scan` completed
+    with live data, and a later `check_subscriptions` call confirmed
+    `live_snapshot_ok: true`).
+
+    **Position review — a material change since the 12/3 check's "zero
+    open positions":** three positions now show in `get_positions`, none
+    present in the last confirmed snapshot (2026-11-09, IHAK only) or
+    the 12/3 zero-position check:
+    - **ANT** (Anthropic): 0.2 sh @ $121.19 avg cost. Live quote (fetched
+      directly via `ib_async`, since ANT isn't in the 205-symbol scan
+      universe): last $125.04, prior close $121.04 — **in the money**,
+      +3.2% above cost.
+    - **QTUM** (Defiance Quantum ETF): 0.4 sh @ $131.40 avg cost. Scan
+      price $128.35 (-3.71% today) — **out of the money**, -2.3% below
+      cost.
+    - **IHAK** (iShares Cybersecurity ETF): 0.3 sh @ $85.14 avg cost — a
+      *reopening* at a different cost basis than its 11/17 closure
+      ($69.14). Scan price $85.45 (+1.36% today) — **in the money**,
+      +0.4%, essentially breakeven.
+
+    Cash fell from $6,489.87 (12/3, equal to net liq with zero
+    positions) to $6,387.53 — a **$102.34 decrease**, matching the
+    combined cost basis of these three positions (0.2×121.19 + 0.4×131.40
+    + 0.3×85.14 = $102.34) almost to the cent, which confirms these are
+    genuine fills rather than a data artifact. No trade-history MCP tool
+    exists to confirm exact fill timestamps or what triggered them — no
+    matching BUY-ANT/BUY-QTUM/BUY-IHAK proposal of this size appears in
+    this session's or the prior session's records. Flagged directly to
+    the user rather than guessed at. Appended a fresh snapshot to
+    `state/positions_history.jsonl` (stale since 2026-11-09 — append one
+    every session per standing practice).
+
+    Full 205-symbol scan at 2026-12-04 21:31:18: 2 buy / 2 sell signals,
+    **2 actionable proposals** — BUY-INDA (India ETF, Stage 1->2, 14 sh,
+    limit $52.64, stop $48.04, risk $63.71, strength 0.81) and BUY-RSPS
+    (equal-weight S&P Industrials, Stage 1->2, 23 sh, limit $32.84, stop
+    $30.04, risk $63.61, strength 0.79), both sitting unapproved in the
+    pending queue — flagged for approval before the next scan drops
+    them, per standing practice. The 2 sell signals (CPER copper, WEAT
+    wheat) are reference-only, no position held in either. Per the
+    user's explicit choice this session, the prior queue's BUY-TSLA
+    (unapproved, qty 1, limit $425.18) and the two reference-only sells
+    (TNA, EWI) were left untouched and, as expected, did not survive
+    this scan — overwritten per
+    [[jtrade-pending-orders-overwritten-each-scan]].
+
+    Broad, sharp selloff today, OpenAI-driven: SPY bar-close 728.08
+    (-1.50%, a later live snapshot read -2.15% — a bar-close-vs-intraday
+    -tick gap, not a contradiction); externally, SPX closed 7,297.07
+    (-1.47%, AP wire via multiple outlets), Dow 50,760.79 (-0.77%),
+    Nasdaq Composite 24,186.78 (-2.37%), Nasdaq 100 -2.59% to 26,895.39
+    — jtrade's own QQQ (-2.64%) and SPY/DIA track closely. Driver:
+    reports that OpenAI missed internal revenue/user-growth targets
+    (annualized revenue ~$50B vs. the ~$68B widely cited last month;
+    CFO Sarah Friar reportedly flagged obligation risk if revenue
+    doesn't accelerate) reignited the AI-capex-fear thread already
+    flagged at the w47/w48 checks (SemiAnalysis's 2028/2030 capex-cut
+    estimates). NVDA fell -7.81% to $138.81, Stage 4 (Decline) — its
+    lowest level logged across this compass's entire check history,
+    erasing the +~20% post-reinstatement bounce the w49 letter itself
+    documented and then some; SMH -6.05%, SOXX -6.59%, XLK -3.76% —
+    semis/AI-infra absorbed most of the damage. Crypto extended
+    yesterday's sharp selloff for a second day: IBIT -7.15%, BITW -7.05%
+    (vs. -12.01%/-9.87% on 12/3) — now a two-day pattern, not a one-off,
+    matching and exceeding the w49 letter's "Bitcoin slipping toward
+    $59,300" risk-appetite framing. SPY/QQQ/DIA/IWM all remain Stage 3
+    (Distribution) — jtrade's own framework still has not confirmed the
+    rally at any point this week.
+
+    Huang's Thursday 12/3 Senate Banking testimony (an open question at
+    the last check) did happen and is now confirmed via WebSearch: he
+    told the committee Nvidia "complied with all export laws" and denied
+    compromising national security via Alice Huang — no apparent
+    bombshell from the hearing itself. Today's selloff is attributable
+    to the separate OpenAI news, not the testimony outcome.
+
+    Cross-checks: SPX/Dow/Nasdaq closes corroborated across multiple
+    independent sources (AP wire via stamfordadvocate.com, portfolio-
+    terminal.com, swingfolio.com) — confidently sourced, unlike several
+    recent checks. NVDA's exact closing print is less clean: one source
+    ties a ~2.94% drop to $230.48 to the OpenAI news without a confirmed
+    date, another describes a ~4% drop to $201 on an unconfirmed
+    "Thursday" session — neither matches jtrade's own $138.81. Since
+    jtrade's figure is a same-day bar-close directly from IBKR and the
+    external figures are undated/conflicting, jtrade's own number is
+    treated as authoritative, but this is flagged as a real discrepancy
+    rather than silently resolved. The November jobs report (due 8:30am
+    ET today per the BLS release schedule, previewed at the last two
+    checks) could not be confirmed from web search — no 2026-dated
+    coverage surfaced; treated as an unconfirmed gap, not disbelieved.
+    VIX and the 10-year yield also could not be confirmed for today
+    specifically; one undated source ties a 10-year spike to ~5.36% to
+    today's OpenAI-driven selloff, but this is not independently
+    corroborated. This extends the external-verification gap flagged at
+    every check since 11/16 to a seventh consecutive session for at
+    least one data point.
   premises:
-    - label: "S&P 500 vs key levels (7609 support / 7650 / 7700 / 7800 breakout-reversal area / 8003-8035 target zone)"
-      lean: neutral
-      detail: "SPX closed 7,683.69 (-0.77%), comfortably inside the 7609-7800 base-case range and well clear of the 7609 critical support, but sliding toward the lower half of the range rather than pressing the 7800 breakout/reversal test."
-    - label: "Breadth beneath the index (% above MAs, % of stocks >20% off highs)"
-      lean: neutral
-      detail: "No independent same-day recompute of the newsletter's own stats (32.8%/28.2%/34.8%/41.2% above 10-/50-/100-/200-day MAs, ~40% of stocks >20% off highs) — these remain sourced, Friday-dated facts pending this week's own confirmation."
-    - label: "Repair vs. rollover in previously-damaged areas (biotech/airlines/homebuilders, MCD/TXN/CRDO/ALAB/AMGN/MRNA/COST/DAL)"
-      lean: neutral
-      detail: "Too early in the week for a same-day read; no IBKR data available today (Gateway down) to check these names individually. First real test arrives as the week progresses."
-    - label: "Leadership concentration (large-cap growth, Magnificent 7 rotation, semiconductor/memory strength)"
+    - label: "Today's OpenAI-driven selloff reverses most of the post-Thanksgiving AI-stock bounce"
       lean: bearish
-      detail: "SMH itself pulled back ~1.9% today alongside the broader market sell-off — a reminder that even current leaders aren't immune to a rates/oil-driven risk-off day, though the pullback stays well above the 573 level that mattered in prior weeks."
-    - label: "Rates vs. oil (10-year near/above 5%, Strait of Hormuz risk)"
+      detail: "NVDA -7.81% to $138.81 (Stage 4), its lowest close in this compass's check history; SMH -6.05%, SOXX -6.59%. Driver: OpenAI reportedly missed internal revenue/user targets (~$50B vs. ~$68B cited last month), reigniting the AI-capex-fear thread flagged since w47/w48."
+    - label: "SPX gave back the 7,350-7,365 resistance it had just reclaimed, without threatening 6,910 support — a clean Base-case session"
+      lean: neutral
+      detail: "SPX 7,297.07 (-1.47%, externally confirmed) and SPY bar-close 728.08 (-1.50%) sit below 7,350-7,365 again after clearing it 12/1-12/3, but remain well above the 6,910 closing-support reference. Matches the w49 letter's own Base-case description almost exactly."
+    - label: "Crypto weakness is now a two-day pattern, not a one-off"
       lean: bearish
-      detail: "10-year yield pushed to ~5.21-5.25%, the highest since 2007, while WTI spiked to ~$96.54 intraday (settling near $92.60) after Trump rejected Iran's Hormuz-reopening proposal Saturday — close to the newsletter's explicitly-flagged 'damaging combination' of yields rising while other pressures build, though Saudi Arabia's alternate-pipeline restoration likely capped the oil spike."
-    - label: "Credit and cross-asset confirmation (HYG, VIX, hedges)"
+      detail: "IBIT -7.15%, BITW -7.05% today, following -12.01%/-9.87% on 12/3 — a second consecutive sharp down day, exceeding the w49 letter's own 'Bitcoin slipping toward $59,300' risk-appetite framing."
+    - label: "Three new/reopened positions appeared since the zero-position 12/3 check, cash-confirmed but mechanism unexplained"
       lean: neutral
-      detail: "HYG $77.54, essentially flat vs Friday's close, with spreads still contained (~2.80% OAS) — no widening yet. VIX stayed low at 14.87 despite the day's yield/oil volatility, still no broad risk-off confirmation."
-    - label: "Flow/positioning backdrop and quarter-end (Sept 30) mechanics"
+      detail: "ANT, QTUM, IHAK opened at a combined cost matching the $102.34 cash decrease almost exactly, but no matching approval record was found this session — flagged directly to the user rather than guessed at."
+    - label: "External verification holds up well for today's index-level closes, less well for NVDA's exact print"
       lean: neutral
-      detail: "Unchanged from the newsletter's own framing — last week's $37.6B equity-fund inflow stayed concentrated in large-cap/tech while small-cap funds lost another $1.02B. Quarter-end (Wed Sept 30) and Micron's after-the-close earnings that day are still ahead, not yet live."
+      detail: "SPX/Dow/Nasdaq closes cross-confirmed across three independent sources. NVDA's external figures ($230.48, $201) conflict with each other and with jtrade's own $138.81 bar-close; jtrade's figure is treated as authoritative but the gap is flagged, not resolved."
   next_catalysts:
-    - "Does WTI reverse further on renewed Hormuz risk, or stabilize near $92-93 after Saturday's Trump/Iran setback and Saudi Arabia's alternate-pipeline restoration"
-    - "Does the 10-year keep climbing past ~5.25% (fresh multi-year highs) or stabilize — the newsletter's 'damaging combination' is yields rising WHILE earnings, credit and leadership weaken together"
-    - "Micron (MU) reports after the close Wednesday Sept 30 — key test of memory/HBM demand and pricing, and whether strong results actually attract buyers"
-    - "Does biotech/airlines/homebuilders repair (and MCD/TXN/CRDO/ALAB/AMGN/MRNA/COST/DAL specifically) continue, or stall now that the week opened with a broad risk-off day"
-    - "Does SMH hold well clear of 573 even after today's pullback, or does semiconductor/mega-cap leadership start weakening alongside the broader market"
-    - "HYG and credit spreads — still contained (~2.80% OAS) but the level to watch for a real warning sign is material widening, not just a soft print"
-    - "IB Gateway was unreachable today (TimeoutError on check_connection/check_subscriptions) — reconnect, confirm account/positions, and run a full scan to fold our own data into this validation"
+    - "Approval decision on BUY-INDA and BUY-RSPS — both live in the pending queue and will be silently dropped if the next scan runs before they're approved or rejected."
+    - "Whether SPX re-tests and reclaims 7,350-7,365, or extends today's reversal toward the 6,910 closing-support reference."
+    - "November nonfarm payrolls (due 8:30am ET today per the BLS schedule) — outcome not yet confirmed from this check."
+    - "Whether jtrade's own Stage/signal framework ever flips SPY/QQQ/DIA/IWM out of Stage 3 (Distribution)."
+    - "Whether today's crypto selloff (IBIT -7.15%, BITW -7.05%, a second consecutive sharp down day) extends into equities or stays contained."
+    - "Clarifying with the user how/why ANT, QTUM, and IHAK were opened since the 12/3 zero-position check — no matching approved order found in this session's records."
+    - "NVDA's exact closing-price discrepancy between jtrade's $138.81 and conflicting external figures ($230.48 / $201) — worth re-checking next session."
+    - "Whether credit (JNK, CCC spreads) starts confirming or keeps lagging the equity rally — not re-checked this session."
