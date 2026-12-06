@@ -21,6 +21,7 @@ from .criteria.base import Criterion
 from .criteria.registry import load_enabled
 from .data.bars import BarProvider
 from .indicators import ma_pct_diffs
+from .returns import period_returns
 from .swing import ema_crossover
 from .universe import Universe, load_universe
 
@@ -38,6 +39,7 @@ class ScreenRow:
     bars: pd.DataFrame = field(default=None, repr=False)  # raw daily OHLCV for sizing
     ma_diffs: dict[str, float | None] = field(default_factory=dict)
     swing: dict = field(default_factory=dict)  # EMA5/15 crossover state (informational)
+    returns: dict = field(default_factory=dict)  # YTD/MTD/WTD % (informational)
     error: str | None = None
 
 
@@ -140,6 +142,13 @@ def run_screen(
         for ticker in universe.all_tickers()
     }
 
+    # YTD/MTD/WTD % return, once per unique symbol (display-only — does not feed
+    # Stage/Signal or order proposals).
+    returns_map: dict[str, dict] = {
+        ticker: period_returns(df["Close"]) if (df := bars_cache.get(ticker)) is not None and not df.empty else {}
+        for ticker in universe.all_tickers()
+    }
+
     rows: list[ScreenRow] = []
     by_sheet: dict[str, list[ScreenRow]] = {}
     for sheet, tickers in universe.by_sheet.items():
@@ -159,6 +168,7 @@ def run_screen(
                 bars=bars_cache.get(ticker),
                 ma_diffs=ma_map.get(ticker, {}),
                 swing=swing_map.get(ticker, {}),
+                returns=returns_map.get(ticker, {}),
                 error=c.get("error"),
             )
             sheet_rows.append(row)

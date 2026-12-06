@@ -302,6 +302,14 @@ def _row(r: ScreenRow, layout_id: str | None, names: dict[str, str] | None = Non
     chg_val = "" if r.change_pct is None else f"{r.change_pct:.8f}"
     swing_val = _swing_sort_value(r.swing)
     swing_cell = _swing_cell(r.swing)
+    ret = r.returns or {}
+    ytd_val = "" if ret.get("ytd") is None else f"{ret['ytd']:.8f}"
+    mtd_val = "" if ret.get("mtd") is None else f"{ret['mtd']:.8f}"
+    wtd_val = "" if ret.get("wtd") is None else f"{ret['wtd']:.8f}"
+    ret_cells = "".join(
+        f'<td class="num mono{_ma_class(ret.get(key))}">{_fmt_change(ret.get(key))}</td>'
+        for key in ("ytd", "mtd", "wtd")
+    )
     ma_cells = "".join(
         f'<td class="num mono{_ma_class(r.ma_diffs.get(key))}">{_fmt_change(r.ma_diffs.get(key))}</td>'
         for key, *_rest in MA_ROADMAP
@@ -309,10 +317,12 @@ def _row(r: ScreenRow, layout_id: str | None, names: dict[str, str] | None = Non
     return (
         f'<tr class="{" ".join(cls)}" data-signal="{r.signal}" '
         f'data-stage="{r.stage or 0}" data-mon="{int(monitor)}" data-tkr="{tkr}" '
-        f'data-chg="{chg_val}" data-swing="{swing_val}">'
+        f'data-chg="{chg_val}" data-swing="{swing_val}" '
+        f'data-ytd="{ytd_val}" data-mtd="{mtd_val}" data-wtd="{wtd_val}">'
         f'<td class="c-tkr">{tkr_link}{mon}</td>'
         f'<td class="num mono">{price}</td>'
         f'<td class="num mono{chg_cls}">{change}</td>'
+        f'{ret_cells}'
         f'<td class="c-stage">{stage_cell}</td>'
         f'<td class="c-sig">{sig}</td>{swing_cell}{ma_cells}</tr>'
     )
@@ -338,7 +348,7 @@ def _panel(name: str, rows: list[ScreenRow], layout_id: str | None,
         </div>
         <div class="tablewrap">
           <table>
-            <thead><tr><th>Ticker</th><th class="num">Price</th><th class="num sortable" data-sort="chg">Chg</th><th>Stage</th><th>Signal</th><th class="sortable" data-sort="swing" title="5/15-day EMA crossover — informational, not an order signal. Click to surface fresh Buy/Sell crosses.">Swing</th>{_MA_TH}</tr></thead>
+            <thead><tr><th>Ticker</th><th class="num">Price</th><th class="num sortable" data-sort="chg">Chg</th><th class="num sortable" data-sort="ytd" title="Year-to-date % return, since the last close of the prior calendar year">YTD</th><th class="num sortable" data-sort="mtd" title="Month-to-date % return, since the last close of the prior calendar month">MTD</th><th class="num sortable" data-sort="wtd" title="Week-to-date % return, since the last close of the prior calendar week">WTD</th><th>Stage</th><th>Signal</th><th class="sortable" data-sort="swing" title="5/15-day EMA crossover — informational, not an order signal. Click to surface fresh Buy/Sell crosses.">Swing</th>{_MA_TH}</tr></thead>
             <tbody>
 {body}
             </tbody>
