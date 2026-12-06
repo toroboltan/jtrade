@@ -247,6 +247,23 @@ def _swing_cell(swing: dict | None) -> str:
     return f'<td class="c-swing"><span class="swing-arrow {cls}" title="{title}">{arrow}</span></td>'
 
 
+def _swing_sort_value(swing: dict | None) -> str:
+    """Sort-priority for the Swing column: fresh Buy > bullish regime > bearish
+    regime > fresh Sell, so toggling the column's sort surfaces fresh Buy crosses
+    first and fresh Sell crosses first on the reverse click. Empty string (like a
+    missing data-chg) sorts to the bottom regardless of direction."""
+    swing = swing or {}
+    regime = swing.get("regime")
+    if regime is None:
+        return ""
+    sig = swing.get("signal")
+    if sig == "Buy":
+        return "2"
+    if sig == "Sell":
+        return "-2"
+    return "1" if regime == "bullish" else "-1"
+
+
 def _row(r: ScreenRow, layout_id: str | None, names: dict[str, str] | None = None) -> str:
     monitor = not r.tradable
     cls = []
@@ -283,6 +300,7 @@ def _row(r: ScreenRow, layout_id: str | None, names: dict[str, str] | None = Non
     tkr = html.escape(r.ticker)
     tkr_link = _tkr_html(r.ticker, layout_id, name=(names or {}).get(r.ticker.upper()))
     chg_val = "" if r.change_pct is None else f"{r.change_pct:.8f}"
+    swing_val = _swing_sort_value(r.swing)
     swing_cell = _swing_cell(r.swing)
     ma_cells = "".join(
         f'<td class="num mono{_ma_class(r.ma_diffs.get(key))}">{_fmt_change(r.ma_diffs.get(key))}</td>'
@@ -290,7 +308,8 @@ def _row(r: ScreenRow, layout_id: str | None, names: dict[str, str] | None = Non
     )
     return (
         f'<tr class="{" ".join(cls)}" data-signal="{r.signal}" '
-        f'data-stage="{r.stage or 0}" data-mon="{int(monitor)}" data-tkr="{tkr}" data-chg="{chg_val}">'
+        f'data-stage="{r.stage or 0}" data-mon="{int(monitor)}" data-tkr="{tkr}" '
+        f'data-chg="{chg_val}" data-swing="{swing_val}">'
         f'<td class="c-tkr">{tkr_link}{mon}</td>'
         f'<td class="num mono">{price}</td>'
         f'<td class="num mono{chg_cls}">{change}</td>'
@@ -319,7 +338,7 @@ def _panel(name: str, rows: list[ScreenRow], layout_id: str | None,
         </div>
         <div class="tablewrap">
           <table>
-            <thead><tr><th>Ticker</th><th class="num">Price</th><th class="num sortable" data-sort="chg">Chg</th><th>Stage</th><th>Signal</th><th title="5/15-day EMA crossover — informational, not an order signal">Swing</th>{_MA_TH}</tr></thead>
+            <thead><tr><th>Ticker</th><th class="num">Price</th><th class="num sortable" data-sort="chg">Chg</th><th>Stage</th><th>Signal</th><th class="sortable" data-sort="swing" title="5/15-day EMA crossover — informational, not an order signal. Click to surface fresh Buy/Sell crosses.">Swing</th>{_MA_TH}</tr></thead>
             <tbody>
 {body}
             </tbody>
@@ -800,12 +819,13 @@ _JS = r"""
   });
   document.getElementById('q').addEventListener('input',function(e){q=e.target.value.trim().toLowerCase(); apply();});
 
-  function sortPanelByChg(panel, dir){
+  function sortPanelByAttr(panel, dir, attr){
     var tbody=panel.querySelector('tbody');
     var rows=[].slice.call(tbody.querySelectorAll('tr'));
+    var name='data-'+attr;
     rows.sort(function(a,b){
-      var av=parseFloat(a.getAttribute('data-chg'));
-      var bv=parseFloat(b.getAttribute('data-chg'));
+      var av=parseFloat(a.getAttribute(name));
+      var bv=parseFloat(b.getAttribute(name));
       if(isNaN(av)) av = dir==='asc' ? Infinity : -Infinity;
       if(isNaN(bv)) bv = dir==='asc' ? Infinity : -Infinity;
       return dir==='asc' ? av-bv : bv-av;
@@ -813,12 +833,14 @@ _JS = r"""
     rows.forEach(function(tr){ tbody.appendChild(tr); });
   }
   panels.forEach(function(p){
-    var th=p.querySelector('th.sortable');
-    if(!th) return;
-    th.addEventListener('click',function(){
-      var dir = th.getAttribute('data-dir')==='desc' ? 'asc' : 'desc';
-      th.setAttribute('data-dir', dir);
-      sortPanelByChg(p, dir);
+    var sortables=[].slice.call(p.querySelectorAll('th.sortable'));
+    sortables.forEach(function(th){
+      th.addEventListener('click',function(){
+        var dir = th.getAttribute('data-dir')==='desc' ? 'asc' : 'desc';
+        sortables.forEach(function(other){ if(other!==th) other.removeAttribute('data-dir'); });
+        th.setAttribute('data-dir', dir);
+        sortPanelByAttr(p, dir, th.getAttribute('data-sort'));
+      });
     });
   });
 })();
