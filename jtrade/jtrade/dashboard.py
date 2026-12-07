@@ -745,6 +745,9 @@ th.sortable[data-dir="asc"]::after{content:"▲"}
 tbody td{padding:.44rem 1rem; border-bottom:1px solid var(--border)}
 tbody tr:last-child td{border-bottom:0}
 tbody tr:hover{background:var(--panel-2)}
+.tablewrap thead th:first-child{position:sticky; left:0; z-index:3; border-right:1px solid var(--border)}
+.tablewrap tbody td:first-child{position:sticky; left:0; z-index:2; background:var(--panel); border-right:1px solid var(--border)}
+.tablewrap tbody tr:hover td:first-child{background:var(--panel-2)}
 .c-tkr .tkrname{font-family:var(--font-mono); font-weight:600}
 td.num{font-size:.82rem}
 td.up{color:var(--up)} td.down{color:var(--down)}
