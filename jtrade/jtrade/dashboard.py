@@ -225,9 +225,9 @@ def _signal_card(p: Proposal, equity: float, layout_id: str | None,
       </article>"""
 
 
-def _swing_cell(swing: dict | None) -> str:
-    """EMA5/15 crossover badge — informational only, mirrors the MA Road Map
-    convention (display-only, never feeds Stage/Signal or order proposals)."""
+def _swing_d_cell(swing: dict | None) -> str:
+    """EMA5/15 crossover badge (daily) — informational only, mirrors the MA Road
+    Map convention (display-only, never feeds Stage/Signal or order proposals)."""
     swing = swing or {}
     regime = swing.get("regime")
     if regime is None:
@@ -247,8 +247,8 @@ def _swing_cell(swing: dict | None) -> str:
     return f'<td class="c-swing"><span class="swing-arrow {cls}" title="{title}">{arrow}</span></td>'
 
 
-def _swing_sort_value(swing: dict | None) -> str:
-    """Sort-priority for the Swing column: fresh Buy > bullish regime > bearish
+def _swing_d_sort_value(swing: dict | None) -> str:
+    """Sort-priority for the SWING-D column: fresh Buy > bullish regime > bearish
     regime > fresh Sell, so toggling the column's sort surfaces fresh Buy crosses
     first and fresh Sell crosses first on the reverse click. Empty string (like a
     missing data-chg) sorts to the bottom regardless of direction."""
@@ -261,6 +261,50 @@ def _swing_sort_value(swing: dict | None) -> str:
         return "2"
     if sig == "Sell":
         return "-2"
+    return "1" if regime == "bullish" else "-1"
+
+
+def _swing_w_cell(swing: dict | None) -> str:
+    """Weekly price-vs-EMA10/SMA30 regime badge — informational only, same
+    fresh-signal/regime convention as SWING-D, plus a neutral (muted "Hold"-style)
+    state for weeks price sits between the two moving averages."""
+    swing = swing or {}
+    regime = swing.get("regime")
+    if regime is None:
+        return '<td class="c-swing">—</td>'
+    sig = swing.get("signal")
+    if sig == "Buy":
+        return '<td class="c-swing"><span class="pill pill--buy">▲ Buy</span></td>'
+    if sig == "Sell":
+        return '<td class="c-swing"><span class="pill pill--sell">▼ Sell</span></td>'
+    if regime == "neutral":
+        title = html.escape("Weekly close is between EMA10 and SMA30 — no clear bias")
+        return f'<td class="c-swing"><span class="hold" title="{title}">Hold</span></td>'
+    bullish = regime == "bullish"
+    arrow = "▲" if bullish else "▼"
+    cls = "up" if bullish else "down"
+    rel = "above" if bullish else "below"
+    bars_since = swing.get("bars_since")
+    since = "" if bars_since is None else f", entered {bars_since} week{'s' if bars_since != 1 else ''} ago"
+    title = html.escape(f"Weekly close {rel} both EMA10 & SMA30 ({regime}){since}")
+    return f'<td class="c-swing"><span class="swing-arrow {cls}" title="{title}">{arrow}</span></td>'
+
+
+def _swing_w_sort_value(swing: dict | None) -> str:
+    """Sort-priority for the SWING-W column: fresh Buy > bullish regime > neutral
+    > bearish regime > fresh Sell. Empty string sorts to the bottom regardless of
+    direction, same as the other sortable columns."""
+    swing = swing or {}
+    regime = swing.get("regime")
+    if regime is None:
+        return ""
+    sig = swing.get("signal")
+    if sig == "Buy":
+        return "2"
+    if sig == "Sell":
+        return "-2"
+    if regime == "neutral":
+        return "0"
     return "1" if regime == "bullish" else "-1"
 
 
@@ -300,8 +344,10 @@ def _row(r: ScreenRow, layout_id: str | None, names: dict[str, str] | None = Non
     tkr = html.escape(r.ticker)
     tkr_link = _tkr_html(r.ticker, layout_id, name=(names or {}).get(r.ticker.upper()))
     chg_val = "" if r.change_pct is None else f"{r.change_pct:.8f}"
-    swing_val = _swing_sort_value(r.swing)
-    swing_cell = _swing_cell(r.swing)
+    swing_d_val = _swing_d_sort_value(r.swing_d)
+    swing_d_cell = _swing_d_cell(r.swing_d)
+    swing_w_val = _swing_w_sort_value(r.swing_w)
+    swing_w_cell = _swing_w_cell(r.swing_w)
     ret = r.returns or {}
     ytd_val = "" if ret.get("ytd") is None else f"{ret['ytd']:.8f}"
     mtd_val = "" if ret.get("mtd") is None else f"{ret['mtd']:.8f}"
@@ -317,14 +363,14 @@ def _row(r: ScreenRow, layout_id: str | None, names: dict[str, str] | None = Non
     return (
         f'<tr class="{" ".join(cls)}" data-signal="{r.signal}" '
         f'data-stage="{r.stage or 0}" data-mon="{int(monitor)}" data-tkr="{tkr}" '
-        f'data-chg="{chg_val}" data-swing="{swing_val}" '
+        f'data-chg="{chg_val}" data-swing-d="{swing_d_val}" data-swing-w="{swing_w_val}" '
         f'data-ytd="{ytd_val}" data-mtd="{mtd_val}" data-wtd="{wtd_val}">'
         f'<td class="c-tkr">{tkr_link}{mon}</td>'
         f'<td class="num mono">{price}</td>'
         f'<td class="num mono{chg_cls}">{change}</td>'
         f'{ret_cells}'
         f'<td class="c-stage">{stage_cell}</td>'
-        f'<td class="c-sig">{sig}</td>{swing_cell}{ma_cells}</tr>'
+        f'<td class="c-sig">{sig}</td>{swing_d_cell}{swing_w_cell}{ma_cells}</tr>'
     )
 
 
@@ -348,7 +394,7 @@ def _panel(name: str, rows: list[ScreenRow], layout_id: str | None,
         </div>
         <div class="tablewrap">
           <table>
-            <thead><tr><th>Ticker</th><th class="num">Price</th><th class="num sortable" data-sort="chg">Chg</th><th class="num sortable" data-sort="ytd" title="Year-to-date % return, since the last close of the prior calendar year">YTD</th><th class="num sortable" data-sort="mtd" title="Month-to-date % return, since the last close of the prior calendar month">MTD</th><th class="num sortable" data-sort="wtd" title="Week-to-date % return, since the last close of the prior calendar week">WTD</th><th>Stage</th><th>Signal</th><th class="sortable" data-sort="swing" title="5/15-day EMA crossover — informational, not an order signal. Click to surface fresh Buy/Sell crosses.">Swing</th>{_MA_TH}</tr></thead>
+            <thead><tr><th>Ticker</th><th class="num">Price</th><th class="num sortable" data-sort="chg">Chg</th><th class="num sortable" data-sort="ytd" title="Year-to-date % return, since the last close of the prior calendar year">YTD</th><th class="num sortable" data-sort="mtd" title="Month-to-date % return, since the last close of the prior calendar month">MTD</th><th class="num sortable" data-sort="wtd" title="Week-to-date % return, since the last close of the prior calendar week">WTD</th><th>Stage</th><th>Signal</th><th class="sortable" data-sort="swing-d" title="5/15-day EMA crossover (daily) — informational, not an order signal. Click to surface fresh Buy/Sell crosses.">SWING-D</th><th class="sortable" data-sort="swing-w" title="Weekly close vs EMA10/SMA30 — informational, not an order signal. Click to surface fresh Buy/Sell entries.">SWING-W</th>{_MA_TH}</tr></thead>
             <tbody>
 {body}
             </tbody>

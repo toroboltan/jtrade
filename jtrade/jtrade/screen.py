@@ -23,6 +23,7 @@ from .data.bars import BarProvider
 from .indicators import ma_pct_diffs
 from .returns import period_returns
 from .swing import ema_crossover
+from .swing_weekly import weekly_ma_regime
 from .universe import Universe, load_universe
 
 
@@ -38,7 +39,8 @@ class ScreenRow:
     tradable: bool
     bars: pd.DataFrame = field(default=None, repr=False)  # raw daily OHLCV for sizing
     ma_diffs: dict[str, float | None] = field(default_factory=dict)
-    swing: dict = field(default_factory=dict)  # EMA5/15 crossover state (informational)
+    swing_d: dict = field(default_factory=dict)  # EMA5/15 crossover state, daily (informational)
+    swing_w: dict = field(default_factory=dict)  # price vs EMA10/SMA30, weekly (informational)
     returns: dict = field(default_factory=dict)  # YTD/MTD/WTD % (informational)
     error: str | None = None
 
@@ -142,6 +144,13 @@ def run_screen(
         for ticker in universe.all_tickers()
     }
 
+    # Weekly price vs EMA10/SMA30 regime, once per unique symbol (display-only —
+    # does not feed Stage/Signal or order proposals).
+    swing_w_map: dict[str, dict] = {
+        ticker: weekly_ma_regime(df["Close"]) if (df := bars_cache.get(ticker)) is not None and not df.empty else {}
+        for ticker in universe.all_tickers()
+    }
+
     # YTD/MTD/WTD % return, once per unique symbol (display-only — does not feed
     # Stage/Signal or order proposals).
     returns_map: dict[str, dict] = {
@@ -167,7 +176,8 @@ def run_screen(
                 tradable=universe.symbols[ticker].tradable,
                 bars=bars_cache.get(ticker),
                 ma_diffs=ma_map.get(ticker, {}),
-                swing=swing_map.get(ticker, {}),
+                swing_d=swing_map.get(ticker, {}),
+                swing_w=swing_w_map.get(ticker, {}),
                 returns=returns_map.get(ticker, {}),
                 error=c.get("error"),
             )
